@@ -32,10 +32,10 @@
 
 | № | Проект | Фокус | Опубликованная документация |
 | :- | :--- | :--- | :--- |
-| 01 | **API Documentation & Integration Analysis** | OpenAPI 3.1, REST API, PostgreSQL, Supabase Edge Function, Docs-as-Code | [Портфолио](https://ekatmoz88-alt.github.io/api-docs-portfolio-v2/) · [Репозиторий](https://git://hub.com/api-docs-portfolio-v2) |
-| 02 | **Oracle Global11 — Data Model & OLAP Architecture** | Структуры БД Oracle 11g, словарь данных, размерное моделирование, DMRS | [Документация](https://ekatmoz88-alt.github.io/global11-demo-data-platform/) · [Репозиторий](https://git://hub.com/global11-demo-data-platform) |
-| 03 | **ППО «Территория» и АРМ «Дешифратор»** | Единый контур с разделением границ: Oracle `CORE_*`, SOAP, SQLite | [Документация](https://ekatmoz88-alt.github.io/territory-descriptor-unified/) · [Репозиторий](https://git://hub.com/territory-descriptor-unified) |
+| 01 | **API Documentation & Integration Analysis** | OpenAPI 3.1, REST API, PostgreSQL, Supabase Edge Function, Docs-as-Code | [Портфолио](https://ekatmoz88-alt.github.io/api-docs-portfolio-v2/) · [Репозиторий](https://github.com/api-docs-portfolio-v2) |
+| 02 | **Oracle Global11 — Data Model & OLAP Architecture** | Структуры БД Oracle 11g, словарь данных, размерное моделирование, DMRS | [Документация](https://ekatmoz88-alt.github.io/global11-demo-data-platform/) · [Репозиторий](https://github.com/global11-demo-data-platform) |
+| 03 | **ППО «Территория» и АРМ «Дешифратор»** | Единый контур с разделением границ: Oracle `CORE_*`, SOAP, SQLite | [Документация](https://ekatmoz88-alt.github.io/territory-descriptor-unified/) · [Репозиторий](https://github.com/territory-descriptor-unified) |
 | 04 | **Architecture Case Studies** | Разбор архитектуры и протоколов по коду (`RUDP`, `Infotainment`, `WolfSSL`, `Valhalla`) | [Кейсы](https://github-profile-dashboard-vite.vercel.app/architecture-case-studies.html) |
-| 05 | **Network Schedule & Technical Documentation** | Топология SpaceWire/Ethernet, wormhole routing, анализ deadlock и временных слотов | [Документация](https://ekatmoz88-alt.github.io/network-schedule-docs/) · [Репозиторий](https://git://hub.com/network-schedule-docs) |
-| 06 | **QuietGridLabs C4 Editor** | Интерактивный редактор C4-диаграмм | [Проект](https://ekatmoz88-alt.github.io/quietgridlabs-c4-editor/) · [Репозиторий](https://git://hub.com/quietgridlabs-c4-editor) |
-| — | **Portfolio Dashboard** | Двуязычная витрина проектов и аудит доказательности репозиториев | [Дашборд](https://github-profile-dashboard-vite.vercel.app/) · [Репозиторий](https://git://hub.com/github-profile-dashboard-vite) |
+| 05 | **Network Schedule & Technical Documentation** | Топология SpaceWire/Ethernet, wormhole routing, анализ deadlock и временных слотов | [Документация](https://ekatmoz88-alt.github.io/network-schedule-docs/) · [Репозиторий](https://github.com/network-schedule-docs) |
+| 06 | **QuietGridLabs C4 Editor** | Интерактивный редактор C4-диаграмм | [Проект](https://ekatmoz88-alt.github.io/quietgridlabs-c4-editor/) · [Репозиторий](https://github.com/quietgridlabs-c4-editor) |
+| — | **Portfolio Dashboard** | Двуязычная витрина проектов и аудит доказательности репозиториев | [Дашборд](https://github-profile-dashboard-vite.vercel.app/) · [Репозиторий](https://github.com/github-profile-dashboard-vite) |
