@@ -2,9 +2,10 @@
   <img src="https://avatars.githubusercontent.com/u/334588904?v=4" width="160" alt="Kate Motsar">
 </p>
 
-<h1 align="center"> from Technical Writer to AI QA Engineer </h1>
+<h1 align="center">Technical Documentation Portfolio</h1>
+
 <p align="center">
-  <strong>API &amp; Integration Architecture · Enterprise Systems · Docs-as-Code</strong>
+  <strong>Systems Analysis · Technical Writing · API & Integration Architecture</strong>
 </p>
 
 <p align="center">
@@ -12,30 +13,123 @@
   <a href="README.ru.md"><img src="https://img.shields.io/badge/RUSSIAN-Read-9b5b3f?style=for-the-badge" alt="Russian version"></a>
 </p>
 
-I work at the intersection of systems analysis, API and integration architecture, and technical documentation.
+I investigate complex software systems, reconstruct their architecture, and turn technical sources into structured, reliable, and maintainable documentation.
 
-I investigate enterprise information systems, analyze existing functionality and data structures, reconstruct architecture from engineering artifacts, and document interactions between system components. I translate technical requirements into structured specifications, describe API contracts, and verify implementation against documented behavior.
+I analyze software, APIs, integrations, and databases. I examine component relationships, reconstruct missing documentation, and explain how systems work through clear diagrams, specifications, and instructions.
 
-I use **Docs-as-Code** as an engineering practice: documentation is version-controlled, reviewed, validated, and published alongside software.
+**PORTFOLIO · SYSTEMS ANALYSIS · TECHNICAL WRITING**
 
-## Core Expertise
+## I investigate systems and explain how they work
 
-- **Systems Analysis:** requirements analysis, functional decomposition, existing-system investigation, reverse engineering, implementation verification.
-- **API & Integration Architecture:** REST, SOAP, OpenAPI 3.1, WSDL, XML/XSD, JSON, integration contracts and data exchange.
-- **Data Analysis & Modeling:** PostgreSQL, Oracle, SQLite, SQL, relational data models, ER modeling, data dictionaries.
-- **Architecture & Process Modeling:** UML, BPMN 2.0, C4, Mermaid.
-- **Technical Writing:** API references, developer documentation, architecture descriptions, technical specifications, system documentation, requirements traceability.
-- **Documentation Engineering:** Docs-as-Code, Markdown, Git, GitHub Actions, Spectral, Redocly CLI, automated validation and publishing.
-- **Engineering Standards:** GOST 19 and GOST 34.
+The LEGO examples below are visual metaphors. The project descriptions reflect the actual areas of work.
 
-## Selected Projects & Portfolio
+## Six projects — one approach
 
-| # | Project | Focus | Published documentation |
-| :- | :--- | :--- | :--- |
-| 01 | **API Documentation & Integration Analysis** | OpenAPI 3.1, REST APIs, PostgreSQL, Supabase Edge Function, Docs-as-Code | [Live portfolio](https://ekatmoz88-alt.github.io/api-docs-portfolio-v2/) · [Repository](https://github.com/api-docs-portfolio-v2) |
-| 02 | **Oracle Global11 — Data Model & OLAP Architecture** | Oracle 11g data structures, data dictionary, dimensional modeling, DMRS | [Live documentation](https://ekatmoz88-alt.github.io/global11-demo-data-platform/) · [Repository](https://github.com/global11-demo-data-platform) |
-| 03 | **PPO Territory & ARM Deshifrator** | Enterprise system & standalone workstation contour, Oracle `CORE_*`, SOAP, SQLite | [Live documentation](https://ekatmoz88-alt.github.io/territory-descriptor-unified/) · [Repository](https://github.com/territory-descriptor-unified) |
-| 04 | **Architecture Case Studies** | Source-based C4 & protocol reviews (`RUDP`, `Infotainment`, `WolfSSL`, `Valhalla`) | [View case studies](https://github-profile-dashboard-vite.vercel.app/architecture-case-studies.html) |
-| 05 | **Network Schedule & Technical Documentation** | SpaceWire/Ethernet topology, wormhole routing, deadlock & time-slot analysis | [Live documentation](https://ekatmoz88-alt.github.io/network-schedule-docs/) · [Repository](https://github.com/network-schedule-docs) |
-| 06 | **QuietGridLabs C4 Editor** | Interactive C4 architecture diagramming tool | [Live project](https://ekatmoz88-alt.github.io/quietgridlabs-c4-editor/) · [Repository](https://github.com/quietgridlabs-c4-editor) |
-| — | **Portfolio Dashboard** | Bilingual interactive showcase & repository evidence audit | [Open dashboard](https://github-profile-dashboard-vite.vercel.app/) · [Repository](https://github.com/github-profile-dashboard-vite) |
+### 01 · API Documentation & Integration Analysis
+
+**How separate parts exchange information**
+
+Imagine two LEGO sets: a car and a robot. To make them work together, you need to understand how their parts connect and how information is exchanged.
+
+**Project focus**
+- Describe API interaction rules.
+- Review request and response structures.
+- Work with PostgreSQL data.
+- Document information-exchange scenarios.
+
+**In simple terms:** I explain how to connect applications so they can exchange data correctly.
+
+[Open live project](https://ekatmoz88-alt.github.io/api-docs-portfolio-v2/) · [GitHub repository](https://github.com/ekatmoz88-alt/api-docs-portfolio-v2)
+
+### 02 · Oracle Global11 — Data Model & OLAP Architecture
+
+**Sorting out a large box of LEGO**
+
+A large collection of pieces needs to be sorted and organized: identify what is available, what each piece is for, and how the pieces relate.
+
+**Project focus**
+- Explore the Oracle database structure.
+- Document tables and relationships.
+- Build a data dictionary.
+- Analyze data structures for OLAP.
+
+**In simple terms:** I create a data catalogue that explains what a database contains and how its elements are related.
+
+[Open live project](https://ekatmoz88-alt.github.io/global11-demo-data-platform/) · [GitHub repository](https://github.com/ekatmoz88-alt/global11-demo-data-platform)
+
+### 03 · PPO Territory & ARM Deshifrator
+
+**How a large system is organized**
+
+A LEGO city consists of buildings, roads, stations, and connected districts. The PPO Territory system and the ARM Deshifrator workstation contour can be understood in a similar way: the enterprise system and the standalone workstation have distinct roles and exchange data under defined rules.
+
+**Project focus**
+- Define subsystem responsibilities and runtime boundaries.
+- Analyze component relationships and data-exchange formats.
+- Investigate database structures and table dictionaries.
+- Document system interactions and SOAP interfaces.
+- Analyze ARM Deshifrator separately, including its features, local storage, and dossier workflows.
+
+**In simple terms:** I explain how the PPO Territory contour is structured, how its components interact, and how the standalone ARM Deshifrator works.
+
+[Open live project](https://ekatmoz88-alt.github.io/territory-descriptor-unified/) · [GitHub repository](https://github.com/ekatmoz88-alt/territory-descriptor-unified)
+
+### 04 · Architecture Case Studies
+
+**Studying completed structures**
+
+Think of several completed LEGO models — a house, a bridge, a car, and a tower. Each can be examined to understand its structure and design principles.
+
+**Project focus**
+- Study software system structures.
+- Analyze relationships between components.
+- Create architecture diagrams.
+- Describe system behavior based on available technical sources.
+
+**In simple terms:** I examine existing system architectures and show how their components are organized.
+
+[View architecture case studies](https://github-profile-dashboard-vite.vercel.app/architecture-case-studies.html)
+
+### 05 · Network Schedule & Technical Documentation
+
+**Build a network. Connect the computers. Deliver the messages.**
+
+Imagine a LEGO city where computers are houses, cables are roads, and messages are small cars. The challenge is to connect the network components and guide messages to their destinations without conflicts.
+
+**Project focus**
+- Document SpaceWire and Ethernet topology.
+- Explain packet transfer and wormhole routing.
+- Analyze conditions that can cause deadlock.
+- Review time-slot allocation and scheduling conflicts.
+
+**In simple terms:** I explain how network nodes exchange packets through a switch and how scheduling helps prevent blocking.
+
+[Open live project](https://ekatmoz88-alt.github.io/network-schedule-docs/) · [GitHub repository](https://github.com/ekatmoz88-alt/network-schedule-docs)
+
+### 06 · QuietGridLabs C4 Editor
+
+**Making system relationships easy to see**
+
+Imagine each LEGO brick as one part of a system. Each part has its own role, but the parts are connected: one passes information to another, and together they perform a larger task.
+
+**Project focus**
+- Place architecture elements as separate building blocks.
+- Show relationships and directions of interaction.
+- Use C4 levels to create different views of a system.
+- Make complex structures easier to understand at a glance.
+
+**In simple terms:** I show which parts make up a system, what each part does, and how they work together.
+
+[Open live project](https://ekatmoz88-alt.github.io/quietgridlabs-c4-editor/) · [GitHub repository](https://github.com/ekatmoz88-alt/quietgridlabs-c4-editor)
+
+## What connects these projects
+
+**Identify system elements → understand each element’s purpose → map relationships → verify behavior → document the result.**
+
+I investigate how systems are built, analyze their components and connections, verify how they work, and create documentation that helps other specialists understand, maintain, and extend the software.
+
+## Portfolio dashboard
+
+Explore the projects through the bilingual portfolio dashboard.
+
+[Open portfolio dashboard](https://github-profile-dashboard-vite.vercel.app/) · [GitHub repository](https://github.com/ekatmoz88-alt/github-profile-dashboard-vite)
