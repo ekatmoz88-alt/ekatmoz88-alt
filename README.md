@@ -2,7 +2,7 @@
   <img src="https://avatars.githubusercontent.com/u/334588904?v=4" width="160" alt="Kate Motsar">
 </p>
 
-<h1 align="center">Systems Analyst | Technical Writer</h1>
+<h1 align="center"> from Technical Writer to AI QA Engineer </h1>
 <p align="center">
   <strong>API &amp; Integration Architecture · Enterprise Systems · Docs-as-Code</strong>
 </p>
