@@ -19,6 +19,38 @@ I analyze software, APIs, integrations, and databases. I examine component relat
 
 **PORTFOLIO · SYSTEMS ANALYSIS · TECHNICAL WRITING**
 
+## AI QA & Agent Evaluation
+
+I help AI agents handle complex technical tasks with evidence-based workflows and explicit quality checks.
+
+- Break work with code, databases, and APIs into clear, verifiable steps.
+- Define strict output contracts: JSON, OpenAPI 3.1, and MCP.
+- Design Quality Gates to check results at important stages.
+- Compare AI-generated answers with source code, database schemas, and technical specifications.
+- Separate verified facts from assumptions and missing evidence.
+
+**Evidence-First:** an AI-generated statement is not treated as a fact until it is supported by a real source.
+
+### Tech stack · LEGO-style building blocks
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON">
+  <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="OpenAPI">
+  <img src="https://img.shields.io/badge/MCP-6D5BD0?style=for-the-badge" alt="MCP">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman">
+  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown">
+  <img src="https://img.shields.io/badge/Spectral-7B61FF?style=for-the-badge" alt="Spectral">
+  <img src="https://img.shields.io/badge/Redoc-8B0000?style=for-the-badge" alt="Redoc">
+</p>
+
+
 ## I investigate systems and explain how they work
 
 The LEGO examples below are visual metaphors. The project descriptions reflect the actual areas of work.
