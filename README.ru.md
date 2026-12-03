@@ -19,6 +19,38 @@
 
 **ПОРТФОЛИО · СИСТЕМНЫЙ АНАЛИЗ · ТЕХНИЧЕСКОЕ ПИСАТЕЛЬСТВО**
 
+## AI QA и тестирование ИИ-агентов
+
+Помогаю ИИ-агентам решать сложные технические задачи с опорой на доказательства и понятные проверки качества.
+
+- Разбиваю работу с кодом, базами данных и API на последовательные проверяемые этапы.
+- Задаю строгие форматы результатов: JSON, OpenAPI 3.1 и MCP.
+- Проектирую Quality Gates — автоматические проверки на важных этапах работы.
+- Сверяю ответы ИИ с исходным кодом, схемами баз данных и техническими спецификациями.
+- Отделяю подтверждённые факты от предположений и случаев, когда данных недостаточно.
+
+**Evidence-First:** ответ ИИ не считается фактом, пока его нельзя подтвердить реальным источником.
+
+### Технологический стек · LEGO-кирпичики
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON">
+  <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="OpenAPI">
+  <img src="https://img.shields.io/badge/MCP-6D5BD0?style=for-the-badge" alt="MCP">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman">
+  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown">
+  <img src="https://img.shields.io/badge/Spectral-7B61FF?style=for-the-badge" alt="Spectral">
+  <img src="https://img.shields.io/badge/Redoc-8B0000?style=for-the-badge" alt="Redoc">
+</p>
+
+
 ## Исследую системы и объясняю, как они работают
 
 Примеры с LEGO ниже — визуальные метафоры. Описания отражают реальные направления работы в проектах.
