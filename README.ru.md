@@ -2,6 +2,10 @@
   <img src="https://avatars.githubusercontent.com/u/334588904?v=4" width="132" alt="Kate Motsar">
 </p>
 
+<p align="center">
+  <img src="./assets/profile-hero.svg" width="100%" alt="Kate Motsar — LEGO-inspired technical portfolio banner">
+</p>
+
 <h1 align="center">KATE MOTSAR</h1>
 <p align="center">
   <strong>ТЕХНИЧЕСКИЙ ПИСАТЕЛЬ · СИСТЕМНЫЙ АНАЛИТИК · AI AGENT QA</strong><br>
