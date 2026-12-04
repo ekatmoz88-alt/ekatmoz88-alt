@@ -2,7 +2,7 @@
   <img src="https://avatars.githubusercontent.com/u/334588904?v=4" width="160" alt="Kate Motsar">
 </p>
 
-<h1 align="center">Technical Documentation Portfolio</h1>
+<h1 align="center">KATE MOTSAR · TECHNICAL DOCS & AI QA</h1>
 
 <p align="center">
   <strong>Systems Analysis · Technical Writing · API & Integration Architecture</strong>
@@ -30,6 +30,23 @@ I help AI agents handle complex technical tasks with evidence-based workflows an
 - Separate verified facts from assumptions and missing evidence.
 
 **Evidence-First:** an AI-generated statement is not treated as a fact until it is supported by a real source.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PHONKPANK-LEGO-8A2BE2?style=for-the-badge&labelColor=111018" alt="PHONKPANK LEGO">
+  <img src="https://img.shields.io/badge/AI_AGENT_QA-EVIDENCE_FIRST-FF2E93?style=for-the-badge&labelColor=111018" alt="AI Agent QA · Evidence First">
+</p>
+
+## Five checks for reliable AI agents
+
+A fluent answer is not enough. We need to verify that the agent actually completed the work.
+
+1. **Task completion** — did the agent produce the result that was requested?
+2. **Factual reliability** — are claims supported by sources rather than invented?
+3. **Tool use** — did the agent call APIs, MCP tools, and other tools correctly?
+4. **Self-checking** — did the agent test its own code and address errors?
+5. **Proof of execution** — are there tests, logs, or other verifiable evidence that the result works?
+
+**Rule:** no evidence, no «verified» status.
 
 ### Tech stack · LEGO-style building blocks
 
