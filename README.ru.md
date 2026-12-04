@@ -36,15 +36,15 @@ const kate = {
 
 ## ▸ TOP_PROJECTS.LIVE // избранные проекты
 
-| Проект | Что показывает | Демо |
-|---|---|---|
-| **API Documentation Portfolio** | REST/SOAP API, OpenAPI 3.1, Redoc, Spectral и тестирование API | [Открыть](https://ekatmoz88-alt.github.io/api-docs-portfolio-v2/) |
-| **Oracle Global11** | Модель данных Oracle, структура БД, словарь данных и анализ архитектуры | [Открыть](https://ekatmoz88-alt.github.io/global11-demo-data-platform/) |
-| **Территория и Дешифратор** | Структура корпоративной системы, границы подсистем, обмен данными и анализ АРМ | [Открыть](https://ekatmoz88-alt.github.io/territory-descriptor-unified/) |
-| **Architecture Case Studies** | Исследование архитектуры, связи компонентов и технические диаграммы | [Открыть](https://github-profile-dashboard-vite.vercel.app/architecture-case-studies.html) |
-| **Network Schedule** | Топология SpaceWire/Ethernet, передача пакетов, расписание и анализ deadlock | [Открыть](https://ekatmoz88-alt.github.io/network-schedule-docs/) |
-| **QuietGridLabs C4 Editor** | Визуальное моделирование программных систем и связей между компонентами | [Открыть](https://ekatmoz88-alt.github.io/quietgridlabs-c4-editor/) |
-| **Portfolio Dashboard** | Общая двуязычная витрина проектов по технической документации и архитектуре | [Открыть](https://github-profile-dashboard-vite.vercel.app/) |
+| Превью | Проект | Что показывает | Демо |
+|---|---|---|---|
+| <img src="./assets/projects/api-neon.svg" width="180" alt="Неоновый LEGO-блок API"> | **API Documentation Portfolio** | REST/SOAP, OpenAPI 3.1, Redoc, Spectral и тестирование API | [Открыть](https://ekatmoz88-alt.github.io/api-docs-portfolio-v2/) |
+| <img src="./assets/projects/global11-neon.svg" width="180" alt="Неоновый LEGO-блок данных Oracle"> | **Oracle Global11** | Модель данных Oracle, структура БД и анализ архитектуры | [Открыть](https://ekatmoz88-alt.github.io/global11-demo-data-platform/) |
+| <img src="./assets/projects/territory-neon.svg" width="180" alt="Неоновый LEGO-блок системы"> | **Территория и Дешифратор** | Структура корпоративной системы, обмен данными и анализ АРМ | [Открыть](https://ekatmoz88-alt.github.io/territory-descriptor-unified/) |
+| <img src="./assets/projects/architecture-neon.svg" width="180" alt="Неоновый LEGO-блок архитектуры C4"> | **Architecture Case Studies** | Исследование архитектуры, связи компонентов и диаграммы | [Открыть](https://github-profile-dashboard-vite.vercel.app/architecture-case-studies.html) |
+| <img src="./assets/projects/network-neon.svg" width="180" alt="Неоновый LEGO-блок сети"> | **Network Schedule** | Топология SpaceWire/Ethernet, передача пакетов и расписание | [Открыть](https://ekatmoz88-alt.github.io/network-schedule-docs/) |
+| — | **QuietGridLabs C4 Editor** | Визуальное моделирование программных систем и связей компонентов | [Открыть](https://ekatmoz88-alt.github.io/quietgridlabs-c4-editor/) |
+| — | **Portfolio Dashboard** | Двуязычная витрина проектов по документации и архитектуре | [Открыть](https://github-profile-dashboard-vite.vercel.app/) |
 
 [Все публичные репозитории GitHub](https://github.com/ekatmoz88-alt?tab=repositories)
 
