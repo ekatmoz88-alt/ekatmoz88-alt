@@ -36,15 +36,15 @@ I also evaluate AI-agent work: whether the task was completed, facts are grounde
 
 ## ▸ TOP_PROJECTS.LIVE // selected work
 
-| Project | What it demonstrates | Live |
-|---|---|---|
-| **API Documentation Portfolio** | REST/SOAP API documentation, OpenAPI 3.1, Redoc, Spectral and API testing | [Open](https://ekatmoz88-alt.github.io/api-docs-portfolio-v2/) |
-| **Oracle Global11** | Oracle data model, database structure, data dictionary and architecture analysis | [Open](https://ekatmoz88-alt.github.io/global11-demo-data-platform/) |
-| **Territory & Deshifrator** | Enterprise system structure, subsystem boundaries, data exchange and workstation analysis | [Open](https://ekatmoz88-alt.github.io/territory-descriptor-unified/) |
-| **Architecture Case Studies** | Architecture investigation, component relationships and technical diagrams | [Open](https://github-profile-dashboard-vite.vercel.app/architecture-case-studies.html) |
-| **Network Schedule** | SpaceWire/Ethernet topology, packet transfer, scheduling and deadlock analysis | [Open](https://ekatmoz88-alt.github.io/network-schedule-docs/) |
-| **QuietGridLabs C4 Editor** | Visual modelling of software systems and their relationships using C4 concepts | [Open](https://ekatmoz88-alt.github.io/quietgridlabs-c4-editor/) |
-| **Portfolio Dashboard** | A central bilingual showcase of technical writing and architecture projects | [Open](https://github-profile-dashboard-vite.vercel.app/) |
+| Preview | Project | What it demonstrates | Live |
+|---|---|---|---|
+| <img src="./assets/projects/api-neon.svg" width="180" alt="Neon API LEGO block"> | **API Documentation Portfolio** | REST/SOAP, OpenAPI 3.1, Redoc, Spectral and API testing | [Open](https://ekatmoz88-alt.github.io/api-docs-portfolio-v2/) |
+| <img src="./assets/projects/global11-neon.svg" width="180" alt="Neon Oracle data LEGO block"> | **Oracle Global11** | Oracle data model, database structure and architecture analysis | [Open](https://ekatmoz88-alt.github.io/global11-demo-data-platform/) |
+| <img src="./assets/projects/territory-neon.svg" width="180" alt="Neon system LEGO block"> | **Territory & Deshifrator** | Enterprise system structure, data exchange and workstation analysis | [Open](https://ekatmoz88-alt.github.io/territory-descriptor-unified/) |
+| <img src="./assets/projects/architecture-neon.svg" width="180" alt="Neon C4 architecture LEGO block"> | **Architecture Case Studies** | Architecture investigation, component relationships and diagrams | [Open](https://github-profile-dashboard-vite.vercel.app/architecture-case-studies.html) |
+| <img src="./assets/projects/network-neon.svg" width="180" alt="Neon network LEGO block"> | **Network Schedule** | SpaceWire/Ethernet topology, packet transfer and scheduling | [Open](https://ekatmoz88-alt.github.io/network-schedule-docs/) |
+| — | **QuietGridLabs C4 Editor** | Visual modelling of software systems using C4 concepts | [Open](https://ekatmoz88-alt.github.io/quietgridlabs-c4-editor/) |
+| — | **Portfolio Dashboard** | Bilingual showcase of technical writing and architecture projects | [Open](https://github-profile-dashboard-vite.vercel.app/) |
 
 [Browse all public repositories](https://github.com/ekatmoz88-alt?tab=repositories)
 
