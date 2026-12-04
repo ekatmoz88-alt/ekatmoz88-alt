@@ -1,184 +1,109 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/334588904?v=4" width="160" alt="Kate Motsar">
+  <img src="https://avatars.githubusercontent.com/u/334588904?v=4" width="132" alt="Kate Motsar">
 </p>
 
-<h1 align="center">KATE MOTSAR · TECHNICAL DOCS & AI QA</h1>
+<h1 align="center">KATE MOTSAR</h1>
+<p align="center">
+  <strong>ТЕХНИЧЕСКИЙ ПИСАТЕЛЬ · СИСТЕМНЫЙ АНАЛИТИК · AI AGENT QA</strong><br>
+  Документация API · Системный анализ · Docs-as-Code · Проверка ИИ-агентов
+</p>
 
 <p align="center">
-  <strong>Системный анализ · Техническое писательство · Архитектура API и интеграций</strong>
+  <a href="README.md"><img src="https://img.shields.io/badge/ENGLISH-Read-243447?style=for-the-badge" alt="English"></a>
+  <a href="README.ru.md"><img src="https://img.shields.io/badge/RUSSIAN-Read-9b5b3f?style=for-the-badge" alt="Russian"></a>
 </p>
 
-<p align="center">
-  <a href="README.md"><img src="https://img.shields.io/badge/ENGLISH-Read-243447?style=for-the-badge" alt="English version"></a>
-  <a href="README.ru.md"><img src="https://img.shields.io/badge/RUSSIAN-Read-9b5b3f?style=for-the-badge" alt="Russian version"></a>
-</p>
+## ▸ ABOUT.ME // обо мне
 
-Исследую сложные программные системы, восстанавливаю их архитектуру и превращаю технические источники в структурированную, достоверную и поддерживаемую документацию.
+```js
+const kate = {
+  role: "Технический писатель · Системный аналитик · AI Agent QA",
+  focus: ["Документация API", "Архитектура систем", "Docs-as-Code"],
+  domains: ["REST", "SOAP", "Базы данных", "Корпоративные интеграции"],
+  tools: ["OpenAPI", "SQL", "Git", "Postman", "MCP"],
+  building: "Понятная документация и проверяемые технические процессы",
+  motto: "Сначала доказательства. Сложное — понятным языком."
+};
+```
 
-Анализирую программное обеспечение, API, интеграции и базы данных. Изучаю связи между компонентами, восстанавливаю недостающую документацию и объясняю, как работают системы, с помощью понятных диаграмм, спецификаций и инструкций.
+Исследую, как устроены программные системы, описываю их компоненты и потоки данных. Превращаю исходный код, схемы, API-контракты и технические материалы в документацию, которой могут пользоваться разработчики и инженеры.
 
-**ПОРТФОЛИО · СИСТЕМНЫЙ АНАЛИЗ · ТЕХНИЧЕСКОЕ ПИСАТЕЛЬСТВО**
+Также проверяю работу ИИ-агентов: выполнили ли они задачу, подтвердили ли факты, правильно ли использовали инструменты, проверили ли код и могут ли доказать результат.
 
-## AI QA и тестирование ИИ-агентов
+## ▸ TOP_PROJECTS.LIVE // избранные проекты
 
-Помогаю ИИ-агентам решать сложные технические задачи с опорой на доказательства и понятные проверки качества.
+| Проект | Что показывает | Демо |
+|---|---|---|
+| **API Documentation Portfolio** | REST/SOAP API, OpenAPI 3.1, Redoc, Spectral и тестирование API | [Открыть](https://ekatmoz88-alt.github.io/api-docs-portfolio-v2/) |
+| **Oracle Global11** | Модель данных Oracle, структура БД, словарь данных и анализ архитектуры | [Открыть](https://ekatmoz88-alt.github.io/global11-demo-data-platform/) |
+| **Территория и Дешифратор** | Структура корпоративной системы, границы подсистем, обмен данными и анализ АРМ | [Открыть](https://ekatmoz88-alt.github.io/territory-descriptor-unified/) |
+| **Architecture Case Studies** | Исследование архитектуры, связи компонентов и технические диаграммы | [Открыть](https://github-profile-dashboard-vite.vercel.app/architecture-case-studies.html) |
+| **Network Schedule** | Топология SpaceWire/Ethernet, передача пакетов, расписание и анализ deadlock | [Открыть](https://ekatmoz88-alt.github.io/network-schedule-docs/) |
+| **QuietGridLabs C4 Editor** | Визуальное моделирование программных систем и связей между компонентами | [Открыть](https://ekatmoz88-alt.github.io/quietgridlabs-c4-editor/) |
+| **Portfolio Dashboard** | Общая двуязычная витрина проектов по технической документации и архитектуре | [Открыть](https://github-profile-dashboard-vite.vercel.app/) |
 
-- Разбиваю работу с кодом, базами данных и API на последовательные проверяемые этапы.
-- Задаю строгие форматы результатов: JSON, OpenAPI 3.1 и MCP.
-- Проектирую Quality Gates — автоматические проверки на важных этапах работы.
-- Сверяю ответы ИИ с исходным кодом, схемами баз данных и техническими спецификациями.
-- Отделяю подтверждённые факты от предположений и случаев, когда данных недостаточно.
+[Все публичные репозитории GitHub](https://github.com/ekatmoz88-alt?tab=repositories)
 
-**Evidence-First:** ответ ИИ не считается фактом, пока его нельзя подтвердить реальным источником.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/PHONKPANK-LEGO-8A2BE2?style=for-the-badge&labelColor=111018" alt="PHONKPANK LEGO">
-  <img src="https://img.shields.io/badge/AI_AGENT_QA-EVIDENCE_FIRST-FF2E93?style=for-the-badge&labelColor=111018" alt="AI Agent QA · Evidence First">
-</p>
-
-## Пять проверок надёжности ИИ-агента
-
-Не достаточно, чтобы агент красиво ответил. Нужно проверить, что он действительно выполнил работу.
-
-1. **Выполнение задачи** — получил ли агент именно тот результат, который запросили?
-2. **Достоверность** — подтверждаются ли факты источниками, а не придуманы ли они?
-3. **Работа с инструментами** — правильно ли агент вызвал API, MCP и другие инструменты?
-4. **Самопроверка** — проверил ли агент собственный код и исправил ли найденные ошибки?
-5. **Доказательство результата** — есть ли тесты, логи или другие проверяемые подтверждения, что результат работает?
-
-**Правило:** нет доказательства — нет статуса «проверено».
-
-### Технологический стек · LEGO-кирпичики
+## ▸ STACK.LOADED // инструменты
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON">
-  <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="OpenAPI">
-  <img src="https://img.shields.io/badge/MCP-6D5BD0?style=for-the-badge" alt="MCP">
+  <img src="https://img.shields.io/badge/REST-API-087E8B?style=for-the-badge" alt="REST API">
+  <img src="https://img.shields.io/badge/SOAP-API-087E8B?style=for-the-badge" alt="SOAP API">
+  <img src="https://img.shields.io/badge/OpenAPI-3.1-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="OpenAPI">
+  <img src="https://img.shields.io/badge/Swagger-Documentation-85EA2D?style=for-the-badge&logo=swagger&logoColor=111111" alt="Swagger">
+  <img src="https://img.shields.io/badge/WSDL-XML%20%2F%20XSD-555555?style=for-the-badge" alt="WSDL XML XSD">
+  <img src="https://img.shields.io/badge/SQL-Database-336791?style=for-the-badge" alt="SQL">
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman">
+  <img src="https://img.shields.io/badge/Redoc-8B0000?style=for-the-badge" alt="Redoc">
+  <img src="https://img.shields.io/badge/Spectral-7B61FF?style=for-the-badge" alt="Spectral">
+  <img src="https://img.shields.io/badge/Vale-Docs%20Lint-6C8EBF?style=for-the-badge" alt="Vale">
+  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman">
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown">
-  <img src="https://img.shields.io/badge/Spectral-7B61FF?style=for-the-badge" alt="Spectral">
-  <img src="https://img.shields.io/badge/Redoc-8B0000?style=for-the-badge" alt="Redoc">
+  <img src="https://img.shields.io/badge/MCP-6D5BD0?style=for-the-badge" alt="MCP">
 </p>
 
+## ▸ AGENT.QA // контроль качества
 
-## Исследую системы и объясняю, как они работают
+Красивый ответ ещё не доказывает, что агент выполнил задачу.
 
-Примеры с LEGO ниже — визуальные метафоры. Описания отражают реальные направления работы в проектах.
+1. **Выполнение задачи** — сделал ли он то, что требовалось?
+2. **Достоверность фактов** — подтверждаются ли утверждения источниками?
+3. **Правильное использование инструментов** — корректно ли вызваны API, MCP и интеграции?
+4. **Самопроверка** — проверил ли агент свой код и обработал ли ошибки?
+5. **Доказательство выполнения** — есть ли тесты, логи или другие проверяемые результаты?
 
-## Шесть проектов — один подход
+**Правило:** нет доказательств — нет статуса «проверено».
 
-### 01 · Документирование API и анализ интеграций
+## ▸ METRICS.LIVE // активность
 
-**Как отдельные приложения обмениваются информацией**
+<a href="https://github.com/ekatmoz88-alt">
+  <img src="https://img.shields.io/badge/GitHub-Публичная%20активность-181717?style=for-the-badge&logo=github" alt="Активность GitHub">
+</a>
+<a href="https://github.com/ekatmoz88-alt?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-Список%20репозиториев-2F80ED?style=for-the-badge" alt="Репозитории">
+</a>
 
-Представьте два набора LEGO: машину и робота. Чтобы они могли работать вместе, нужно понять, как соединяются их детали и как между ними передаётся информация.
+Актуальные репозитории и график активности доступны непосредственно на GitHub. Не указываю вручную рассчитанные цифры как будто это живая статистика.
 
-**Что рассматривается в проекте**
-- Описание правил взаимодействия через API.
-- Анализ структур запросов и ответов.
-- Работа с данными PostgreSQL.
-- Документирование сценариев обмена данными.
+## ▸ PHILOSOPHY // принципы
 
-**Простыми словами:** объясняю, как соединить приложения, чтобы они правильно обменивались данными.
+> **«Объяснять сложное простым языком.  
+> Проверять то, что можно проверить.  
+> Не выдавать предположение за факт».**
+>
+> — Evidence First
 
-[Открыть проект](https://ekatmoz88-alt.github.io/api-docs-portfolio-v2/) · [Репозиторий GitHub](https://github.com/ekatmoz88-alt/api-docs-portfolio-v2)
+## ▸ COMMUNITY.JOIN // контакты
 
-### 02 · Oracle Global11 — модель данных и архитектура OLAP
+<p>
+  <a href="https://linkedin.com/in/kate-motsar-b56974267"><img src="https://img.shields.io/badge/LinkedIn-Связаться-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/ekatmoz88-alt"><img src="https://img.shields.io/badge/GitHub-Профиль-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github-profile-dashboard-vite.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Портфолио-8A2BE2?style=for-the-badge" alt="Портфолио"></a>
+</p>
 
-**Сортировка большой коробки LEGO**
-
-Большую коллекцию деталей нужно упорядочить: определить, что в ней есть, для чего нужна каждая деталь и как детали связаны между собой.
-
-**Что рассматривается в проекте**
-- Исследование структуры базы данных Oracle.
-- Описание таблиц и связей.
-- Формирование словаря данных.
-- Анализ структур данных для OLAP.
-
-**Простыми словами:** создаю каталог, который объясняет, что хранится в базе данных и как связаны её элементы.
-
-[Открыть проект](https://ekatmoz88-alt.github.io/global11-demo-data-platform/) · [Репозиторий GitHub](https://github.com/ekatmoz88-alt/global11-demo-data-platform)
-
-### 03 · ППО «Территория» и АРМ «Дешифратор»
-
-**Как устроена большая система**
-
-Город из LEGO состоит из зданий, дорог, станций и связанных районов. ППО «Территория» и АРМ «Дешифратор» можно представить похожим образом: у корпоративной системы и автономного рабочего места разные задачи и границы работы, а обмен данными происходит по определённым правилам.
-
-**Что рассматривается в проекте**
-- Определение ответственности подсистем и границ их выполнения.
-- Анализ связей компонентов и форматов обмена данными.
-- Исследование структур баз данных и словарей таблиц.
-- Документирование взаимодействий системы и SOAP-интерфейсов.
-- Отдельный анализ АРМ «Дешифратор»: функции, локальное хранение данных и сценарии работы с досье.
-
-**Простыми словами:** объясняю структуру ППО «Территория», взаимодействие её компонентов и работу автономного АРМ «Дешифратор».
-
-[Открыть проект](https://ekatmoz88-alt.github.io/territory-descriptor-unified/) · [Репозиторий GitHub](https://github.com/ekatmoz88-alt/territory-descriptor-unified)
-
-### 04 · Архитектурные кейсы
-
-**Исследование готовых конструкций**
-
-Представьте несколько собранных моделей LEGO: дом, мост, машину и башню. Каждую можно изучить, чтобы понять её устройство и принципы построения.
-
-**Что рассматривается в проекте**
-- Исследование структуры программных систем.
-- Анализ связей между компонентами.
-- Создание архитектурных диаграмм.
-- Описание поведения систем на основе доступных технических источников.
-
-**Простыми словами:** изучаю существующую архитектуру и показываю, как организованы её компоненты.
-
-[Посмотреть архитектурные кейсы](https://github-profile-dashboard-vite.vercel.app/architecture-case-studies.html)
-
-### 05 · Сетевое расписание и техническая документация
-
-**Построить сеть. Соединить компьютеры. Доставить сообщения.**
-
-Представьте город из LEGO, где компьютеры — это дома, кабели — дороги, а сообщения — маленькие машинки. Нужно соединить элементы сети и проложить маршруты так, чтобы сообщения доходили до адресатов и не мешали друг другу.
-
-**Что рассматривается в проекте**
-- Документирование топологии SpaceWire и Ethernet.
-- Объяснение передачи пакетов и wormhole routing.
-- Анализ условий возникновения взаимных блокировок (deadlock).
-- Анализ распределения временных слотов и конфликтов расписания.
-
-**Простыми словами:** объясняю, как сетевые узлы обмениваются пакетами через коммутатор и как расписание помогает предотвращать блокировки.
-
-[Открыть проект](https://ekatmoz88-alt.github.io/network-schedule-docs/) · [Репозиторий GitHub](https://github.com/ekatmoz88-alt/network-schedule-docs)
-
-### 06 · QuietGridLabs C4 Editor
-
-**Наглядное представление связей между компонентами**
-
-Представьте, что каждая деталь LEGO — это часть программной системы. У каждой части своя задача, но они соединены: одна передаёт информацию другой, а вместе они выполняют общую работу.
-
-**Что рассматривается в проекте**
-- Размещение элементов архитектуры как отдельных блоков.
-- Отображение связей и направлений взаимодействия.
-- Использование уровней C4 для представления системы с разных сторон.
-- Упрощение восприятия сложной структуры.
-
-**Простыми словами:** показываю, из каких частей состоит система, за что отвечает каждая часть и как они работают вместе.
-
-[Открыть проект](https://ekatmoz88-alt.github.io/quietgridlabs-c4-editor/) · [Репозиторий GitHub](https://github.com/ekatmoz88-alt/quietgridlabs-c4-editor)
-
-## Что объединяет эти проекты
-
-**Определить элементы системы → понять назначение каждого элемента → описать связи → проверить поведение → задокументировать результат.**
-
-Исследую устройство систем, анализирую их компоненты и связи, проверяю, как они работают, и создаю документацию, которая помогает специалистам понимать, сопровождать и развивать программное обеспечение.
-
-## Дашборд портфолио
-
-Все проекты собраны в двуязычной интерактивной витрине.
-
-[Открыть дашборд](https://github-profile-dashboard-vite.vercel.app/) · [Репозиторий GitHub](https://github.com/ekatmoz88-alt/github-profile-dashboard-vite)
+<p align="center"><sub>ТЕХНИЧЕСКАЯ ДОКУМЕНТАЦИЯ · СИСТЕМНОЕ МЫШЛЕНИЕ · ДОКАЗАТЕЛЬНЫЙ AI QA</sub></p>
