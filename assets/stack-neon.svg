@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="190" viewBox="0 0 1120 190" role="img" aria-labelledby="t d">
+<title id="t">Neon technology stack</title><desc id="d">Glowing cyberpunk LEGO tiles for API, OpenAPI, databases, Git and MCP.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050816"/><stop offset="1" stop-color="#160825"/></linearGradient>
+ <linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff59d6"/><stop offset="1" stop-color="#982cff"/></linearGradient>
+ <linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5cfff4"/><stop offset="1" stop-color="#147aff"/></linearGradient>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eaff71"/><stop offset="1" stop-color="#00bd91"/></linearGradient>
+ <linearGradient id="v" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d0a1ff"/><stop offset="1" stop-color="#7040ff"/></linearGradient>
+ <filter id="glow" x="-60%" y="-70%" width="220%" height="240%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#57eaff" stroke-opacity=".1"/></pattern>
+</defs>
+<rect width="1120" height="190" rx="18" fill="url(#bg)"/><rect width="1120" height="190" rx="18" fill="url(#grid)"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle" filter="url(#glow)">
+ <g transform="translate(30 34)"><rect x="0" y="24" width="245" height="92" rx="13" fill="url(#p)" stroke="#ffb5ec" stroke-width="2"/><rect x="24" y="4" width="42" height="29" rx="9" fill="#ff91dc"/><rect x="178" y="4" width="42" height="29" rx="9" fill="#ff91dc"/><text x="122" y="79" fill="#210822" font-size="24" font-weight="900">REST / SOAP</text></g>
+ <g transform="translate(306 34)"><rect x="0" y="24" width="245" height="92" rx="13" fill="url(#c)" stroke="#b6ffff" stroke-width="2"/><rect x="24" y="4" width="42" height="29" rx="9" fill="#9ffff7"/><rect x="178" y="4" width="42" height="29" rx="9" fill="#9ffff7"/><text x="122" y="79" fill="#041a2b" font-size="24" font-weight="900">OPENAPI</text></g>
+ <g transform="translate(582 34)"><rect x="0" y="24" width="245" height="92" rx="13" fill="url(#g)" stroke="#f4ffb2" stroke-width="2"/><rect x="24" y="4" width="42" height="29" rx="9" fill="#efff9c"/><rect x="178" y="4" width="42" height="29" rx="9" fill="#efff9c"/><text x="122" y="79" fill="#10251d" font-size="24" font-weight="900">SQL / ORACLE</text></g>
+ <g transform="translate(858 34)"><rect x="0" y="24" width="232" height="92" rx="13" fill="url(#v)" stroke="#e2c7ff" stroke-width="2"/><rect x="24" y="4" width="42" height="29" rx="9" fill="#c6a4ff"/><rect x="165" y="4" width="42" height="29" rx="9" fill="#c6a4ff"/><text x="116" y="79" fill="#160b32" font-size="24" font-weight="900">GIT / MCP</text></g>
+</g>
+<g fill="#9bb9d8" font-family="Arial,sans-serif" font-size="10" letter-spacing="3"><text x="152" y="166" text-anchor="middle">API CONTRACTS</text><text x="428" y="166" text-anchor="middle">SPECIFICATION</text><text x="704" y="166" text-anchor="middle">DATA LAYER</text><text x="974" y="166" text-anchor="middle">TOOLING</text></g>
+<rect x="1" y="1" width="1118" height="188" rx="17" fill="none" stroke="#4feeff" stroke-opacity=".5"/>
+</svg>
