@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Kate Motsar — Technical Documentation and AI Agent QA</title>
+  <desc id="desc">A modular LEGO-inspired system diagram with API, data, architecture and quality assurance blocks connected by neon lines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10121b"/>
+      <stop offset="1" stop-color="#1b1630"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff4fa3"/><stop offset="1" stop-color="#b52dff"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#42e8e0"/><stop offset="1" stop-color="#2687ff"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d5ff5c"/><stop offset="1" stop-color="#57d68d"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a9a2c7" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="26" fill="url(#grid)"/>
+  <path d="M55 292H1145" stroke="#6b6484" stroke-opacity=".35"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="64" y="75" fill="#a9a2c7" font-size="16" font-weight="700" letter-spacing="4">KATE MOTSAR / TECHNICAL PORTFOLIO</text>
+    <text x="62" y="142" fill="#fff" font-size="43" font-weight="800" letter-spacing="-.8">MAKE COMPLEX SYSTEMS</text>
+    <text x="62" y="193" fill="#fff" font-size="43" font-weight="800" letter-spacing="-.8">UNDERSTANDABLE.</text>
+    <text x="65" y="236" fill="#b9b4ce" font-size="18">API DOCS  ·  SYSTEMS ANALYSIS  ·  AI AGENT QA</text>
+    <text x="65" y="318" fill="#ff75b7" font-size="13" font-weight="800" letter-spacing="3">EVIDENCE FIRST</text>
+  </g>
+  <g fill="none" stroke-width="3" filter="url(#glow)" opacity=".9">
+    <path d="M760 120H845M930 120H1015M845 120V236H930" stroke="#ff55a7"/>
+    <path d="M760 236H845M930 236H1015" stroke="#45d9e8"/>
+    <path d="M887 158V198" stroke="#d4ff65"/>
+  </g>
+  <g stroke="#0a0b12" stroke-width="3">
+    <g transform="translate(704 76)">
+      <rect x="0" y="22" width="112" height="76" rx="13" fill="url(#pink)"/>
+      <rect x="12" y="4" width="25" height="23" rx="8" fill="#ff83bf"/><rect x="75" y="4" width="25" height="23" rx="8" fill="#ff83bf"/>
+      <text x="56" y="67" text-anchor="middle" fill="#190d20" stroke="none" font-family="Arial,sans-serif" font-size="16" font-weight="900">API</text>
+    </g>
+    <g transform="translate(860 76)">
+      <rect x="0" y="22" width="112" height="76" rx="13" fill="url(#cyan)"/>
+      <rect x="12" y="4" width="25" height="23" rx="8" fill="#8af5ed"/><rect x="75" y="4" width="25" height="23" rx="8" fill="#8af5ed"/>
+      <text x="56" y="67" text-anchor="middle" fill="#071b2b" stroke="none" font-family="Arial,sans-serif" font-size="16" font-weight="900">DATA</text>
+    </g>
+    <g transform="translate(1016 76)">
+      <rect x="0" y="22" width="112" height="76" rx="13" fill="url(#lime)"/>
+      <rect x="12" y="4" width="25" height="23" rx="8" fill="#edff9b"/><rect x="75" y="4" width="25" height="23" rx="8" fill="#edff9b"/>
+      <text x="56" y="67" text-anchor="middle" fill="#142414" stroke="none" font-family="Arial,sans-serif" font-size="15" font-weight="900">SYSTEM</text>
+    </g>
+    <g transform="translate(860 192)">
+      <rect x="0" y="22" width="112" height="76" rx="13" fill="#8d69ff"/>
+      <rect x="12" y="4" width="25" height="23" rx="8" fill="#b7a3ff"/><rect x="75" y="4" width="25" height="23" rx="8" fill="#b7a3ff"/>
+      <text x="56" y="67" text-anchor="middle" fill="#130d2b" stroke="none" font-family="Arial,sans-serif" font-size="15" font-weight="900">AI QA</text>
+    </g>
+  </g>
+  <g fill="#f3efff" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">
+    <text x="760" y="304" text-anchor="middle">CONTRACTS</text>
+    <text x="916" y="304" text-anchor="middle">STRUCTURE</text>
+    <text x="1072" y="304" text-anchor="middle">EVIDENCE</text>
+  </g>
+  <circle cx="887" cy="178" r="5" fill="#d5ff5c" filter="url(#glow)"/>
+</svg>
