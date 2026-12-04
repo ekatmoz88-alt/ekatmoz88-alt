@@ -50,6 +50,10 @@ I also evaluate AI-agent work: whether the task was completed, facts are grounde
 
 ## ▸ STACK.LOADED // toolkit
 
+<p align="center">
+  <img src="./assets/stack-neon.svg" width="100%" alt="Neon cyberpunk LEGO technology stack">
+</p>
+
 <p>
   <img src="https://img.shields.io/badge/REST-API-087E8B?style=for-the-badge" alt="REST API">
   <img src="https://img.shields.io/badge/SOAP-API-087E8B?style=for-the-badge" alt="SOAP API">
