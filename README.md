@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/334588904?v=4" width="132" alt="Kate Motsar">
-</p>
-
-<p align="center">
   <img src="./assets/profile-hero.svg" width="100%" alt="Kate Motsar — LEGO-inspired technical portfolio banner">
 </p>
 
