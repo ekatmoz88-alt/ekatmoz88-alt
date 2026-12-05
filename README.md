@@ -13,6 +13,8 @@
   <a href="README.ru.md"><img src="https://img.shields.io/badge/RUSSIAN-Read-9b5b3f?style=for-the-badge" alt="Russian"></a>
 </p>
 
+<p align="center"><a href="https://ekatmoz88-alt.github.io/"><strong>Open Main Portfolio Website</strong></a></p>
+
 ## ▸ ABOUT.ME // who i am
 
 ```js
