@@ -4,8 +4,8 @@
 
 <h1 align="center">KATE MOTSAR</h1>
 <p align="center">
-  <strong>TECHNICAL WRITER · SYSTEMS ANALYST · AI AGENT QA</strong><br>
-  API Documentation · Systems Analysis · Docs-as-Code · Evidence-First Workflows
+  <strong>TECHNICAL WRITER · SOFTWARE DOCUMENTATION ANALYST · AI AGENT QA</strong><br>
+  Software Documentation Analysis · API Documentation · Code Investigation · Docs-as-Code
 </p>
 
 <p align="center">
@@ -19,8 +19,8 @@
 
 ```js
 const kate = {
-  role: "Technical Writer · Systems Analyst · AI Agent QA",
-  focus: ["API Documentation", "System Architecture", "Docs-as-Code"],
+  role: "Technical Writer · Software Documentation Analyst · AI Agent QA",
+  focus: ["Software Documentation Analysis", "Code Investigation", "Architecture Analysis", "Docs-as-Code"],
   domains: ["REST", "SOAP", "Databases", "Enterprise Integrations"],
   tools: ["OpenAPI", "SQL", "Git", "Postman", "MCP"],
   building: "Clear documentation and verifiable technical workflows",
@@ -28,7 +28,7 @@ const kate = {
 };
 ```
 
-I investigate how software systems work, map their components and data flows, and turn source code, schemas, API contracts, and technical materials into documentation that developers and engineers can use.
+I investigate existing software systems by examining source code and observable behavior. I analyze system components and relationships, compare available documentation with source code and technical artifacts, identify gaps and inconsistencies, and refactor Markdown documentation. I document architecture relationships only when they are supported by evidence.
 
 I also evaluate AI-agent work: whether the task was completed, facts are grounded, tools were used correctly, code was checked, and the result can be proven.
 
@@ -112,4 +112,4 @@ Live repository and contribution information is available on GitHub. I do not pu
   <a href="https://github-profile-dashboard-vite.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-8A2BE2?style=for-the-badge" alt="Portfolio"></a>
 </p>
 
-<p align="center"><sub>TECHNICAL DOCS · SYSTEMS THINKING · EVIDENCE-BASED AI QA</sub></p>
+<p align="center"><sub>TECHNICAL WRITING · SOFTWARE DOCUMENTATION ANALYSIS · EVIDENCE-BASED AI QA</sub></p>
