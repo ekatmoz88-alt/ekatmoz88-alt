@@ -4,7 +4,7 @@
 
 **TECHNICAL WRITER · SYSTEMS ANALYST · AI QA**
 
-[English](README.md) · [Русский](README.ru.md) · [Portfolio](https://github.io)
+[English](README.md) · [Русский](README.ru.md) · [Portfolio Dashboard](https://github-profile-dashboard-vite.vercel.app/)
 
 ## ▸ ABOUT.ME // overview
 
@@ -21,14 +21,15 @@ I examine source code, data schemas, and runtime logs to produce verifiable tech
 
 ## ▸ TOP_PROJECTS.LIVE // selected work
 
-* **[AI Claim Verification](https://github.com)** — Python verifier checking AI outputs against Git hashes, JSON Schema, and CI quality gates.
-* **[API Portfolio](https://github.io)** — OpenAPI 3.1 and SOAP/WSDL contracts validated with Spectral and Redocly CLI.
-* **[Architecture Case Studies](https://vercel.app)** — C4 diagrams, sequence flows, and Protobuf specs reconstructed from C/C++ code.
-* **[Oracle Global11](https://github.io)** — Relational and OLAP data models built with Oracle DMRS metadata analysis.
-* **[Territory & Deshifrator](https://github.io)** — Multi-contour system and workstation architecture documentation.
-* **[Network Schedule](https://github.io)** — SpaceWire and Ethernet topology and slot scheduling specs.
+* **[AI Claim Verification](https://github.com/ekatmoz88-alt/ai-claim-verification)** — Python verifier checking AI outputs against Git hashes, JSON Schema, and CI quality gates.
+* **[API Portfolio](https://ekatmoz88-alt.github.io/api-docs-portfolio-v2/)** — OpenAPI 3.1 and SOAP/WSDL contracts validated with Spectral and Redocly CLI.
+* **[Architecture Case Studies](https://github-profile-dashboard-vite.vercel.app/architecture-case-studies.html)** — source-based C4 and protocol studies covering RUDP, infotainment services, embedded TLS, and routing.
+* **[Oracle Global11](https://ekatmoz88-alt.github.io/global11-demo-data-platform/)** — Relational and OLAP data models built with Oracle DMRS metadata analysis.
+* **[Territory & Deshifrator](https://ekatmoz88-alt.github.io/territory-descriptor-unified/)** — Multi-contour system and workstation architecture documentation.
+* **[Network Schedule](https://ekatmoz88-alt.github.io/network-schedule-docs/)** — SpaceWire and Ethernet topology and slot scheduling specs.
+* **[UMMS Local SOAP Stand](https://github.com/ekatmoz88-alt/umms-local-stand)** — legacy SOAP reverse engineering, local Python Mock with 12 handlers, and focused Unit/Contract tests. The Contract test covers `searchPersonFile`; full XSD validation is not implemented.
 
-[Browse all public repositories](https://github.com)
+[Browse all public repositories](https://github.com/ekatmoz88-alt?tab=repositories)
 
 ## ▸ STACK.LOADED // toolkit
 
@@ -54,6 +55,6 @@ I examine source code, data schemas, and runtime logs to produce verifiable tech
 
 ## ▸ COMMUNITY.JOIN // connect
 
-* [GitHub](https://github.com)
-* [LinkedIn](https://linkedin.com)
-* [Portfolio Dashboard](https://vercel.app)
+* [GitHub](https://github.com/ekatmoz88-alt)
+* [LinkedIn](https://www.linkedin.com/in/kate-motsar-b56974267/)
+* [Portfolio Dashboard](https://github-profile-dashboard-vite.vercel.app/)
