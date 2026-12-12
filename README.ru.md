@@ -2,7 +2,7 @@
 
 СИСТЕМНЫЙ АНАЛИТИК · AI QA · АРХИТЕКТОР ДОКУМЕНТАЦИИ
 Анализ программных систем · API-контракты · Исследование кода · Docs-as-Code
-English · Русский · Основное портфолио
+[English](README.md) · [Русский](README.ru.md) · [Витрина проектов](https://github-profile-dashboard-vite.vercel.app/)
 
 ▸ ABOUT.ME // обо мне
 
@@ -18,13 +18,14 @@ const kate = {
 
 ▸ TOP_PROJECTS.LIVE // избранные проекты
 
-• AI Claim Verification — Python-движок проверки технических утверждений ИИ по хэшам Git, JSON Schema и CI-гейтам.
-• API Documentation Portfolio — Спецификации REST (OpenAPI 3.1) и SOAP/WSDL с валидацией через Spectral и Redocly CLI.
-• Architecture Case Studies — Диаграммы C4, последовательности и контракты, восстановленные по исходному коду.
-• Oracle Global11 — Реляционная и OLAP-модель данных с анализом метаданных Oracle DMRS.
-• Территория и Дешифратор — Архитектура многоконтурной системы и автоматизированных рабочих мест.
-• Network Schedule — Логическая модель сети SpaceWire/Ethernet и планирование временных слотов.
-Все публичные репозитории
+• [AI Claim Verification](https://github.com/ekatmoz88-alt/ai-claim-verification) — Python-проект для проверки технических утверждений ИИ по исходным файлам, Git-ревизиям, схемам, тестам и CI-доказательствам.
+• [API Documentation Portfolio](https://ekatmoz88-alt.github.io/api-docs-portfolio-v2/) · [репозиторий](https://github.com/ekatmoz88-alt/api-docs-portfolio-v2) — REST/OpenAPI 3.1 и SOAP/WSDL, проверка спецификаций через Spectral и Redocly CLI.
+• [Architecture Case Studies](https://github-profile-dashboard-vite.vercel.app/architecture-case-studies.html) — архитектурные исследования C4 и протоколов на основе исходного кода: RUDP, infotainment, embedded TLS и routing.
+• [Oracle Global11](https://ekatmoz88-alt.github.io/global11-demo-data-platform/) · [репозиторий](https://github.com/ekatmoz88-alt/global11-demo-data-platform) — реляционная и OLAP-модели, словарь данных и анализ метаданных Oracle DMRS.
+• [Территория и Дешифратор](https://ekatmoz88-alt.github.io/territory-descriptor-unified/) · [репозиторий](https://github.com/ekatmoz88-alt/territory-descriptor-unified) — документация архитектуры системы, интеграционных границ и рабочих мест.
+• [Network Schedule](https://ekatmoz88-alt.github.io/network-schedule-docs/) · [репозиторий](https://github.com/ekatmoz88-alt/network-schedule-docs) — логическая топология SpaceWire/Ethernet и документация временного планирования.
+• [UMMS Local SOAP Stand](https://github.com/ekatmoz88-alt/umms-local-stand) — reverse engineering legacy SOAP, локальный Python Mock с 12 обработчиками и Unit/Contract-тесты. Contract-тест покрывает `searchPersonFile`; полная XSD-валидация не реализована.
+[Все публичные репозитории GitHub](https://github.com/ekatmoz88-alt?tab=repositories)
 
 ▸ STACK.LOADED // инструменты
 
@@ -46,6 +47,6 @@ const kate = {
 
 ▸ COMMUNITY.JOIN // контакты
 
-• GitHub
-• LinkedIn
-• Витрина проектов
+• [GitHub](https://github.com/ekatmoz88-alt)
+• [LinkedIn](https://www.linkedin.com/in/kate-motsar-b56974267/)
+• [Витрина проектов](https://github-profile-dashboard-vite.vercel.app/)
