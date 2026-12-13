@@ -1,23 +1,23 @@
-
+![Portfolio Banner](./assets/profile-hero.svg)
 
 # КАТЕ МОЦАРЬ
 
-**AI WORKFLOW INVESTIGATION & VALIDATION**
+**AI WORKFLOW INVESTIGATION & VALIDATION**  
 *Исследование AI-workflow · Проверка технических утверждений · Качество документации*
 
 ### Кинематографическое портфолио
 
-\<p align="center">
-&#x20; \<a href="[https://ekatmoz88-alt.github.io/ekatmoz88-alt/](https://ekatmoz88-alt.github.io/ekatmoz88-alt/)" target="\_blank" rel="noopener noreferrer">
-&#x20;   \<img src="[https://img.shields.io/badge/▶\_СМОТРЕТЬ_КИНО_ИНТРО-0a0e1a?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=1d0d3d](https://img.shields.io/badge/▶_СМОТРЕТЬ_КИНО_ИНТРО-0a0e1a?style=for-the-badge\&logo=github\&logoColor=00F0FF\&labelColor=1d0d3d)" alt="Смотреть кино-интро" />
-&#x20; \</a>
-&#x20; \<br>
-&#x20; \<sub>15-секундное анимированное интро · опциональный синтезированный звук\</sub>
-\</p>
+<p align="center">
+  <a href="https://ekatmoz88-alt.github.io/ekatmoz88-alt/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/▶_СМОТРЕТЬ_КИНО_ИНТРО-0a0e1a?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=1d0d3d" alt="Смотреть кино-интро" />
+  </a>
+  <br>
+  <sub>15-секундное анимированное интро · опциональный синтезированный звук</sub>
+</p>
 
-\<p align="center">
-&#x20; \<a href="./README.md">English\</a> · \<a href="./README.ru.md">Русский\</a> · \<a href="[https://github-profile-dashboard-vite.vercel.app/](https://github-profile-dashboard-vite.vercel.app/)" target="\_blank" rel="noopener noreferrer">Портфолио-дашборд\</a>
-\</p>
+<p align="center">
+  <a href="./README.md">English</a> · <a href="./README.ru.md">Русский</a> · <a href="https://github-profile-dashboard-vite.vercel.app/" target="_blank" rel="noopener noreferrer">Портфолио-дашборд</a>
+</p>
 
 ---
 
@@ -107,10 +107,10 @@
 При проверке AI-workflow и технических результатов оцениваю:
 
 ```text
-[01] Полнота       — выполнены ли поставленные требования?
-[02] Достоверность — подтверждаются ли утверждения источниками?
-[03] Согласованность — не противоречат ли результаты друг другу?
-[04] Корректность  — правильно ли обработаны данные и ошибки?
+[01] Полнота          — выполнены ли поставленные требования?
+[02] Достоверность    — подтверждаются ли утверждения источниками?
+[03] Согласованность  — не противоречат ли результаты друг другу?
+[04] Корректность     — правильно ли обработаны данные и ошибки?
 [05] Прослеживаемость — можно ли восстановить ход проверки?
 ```
 
@@ -120,10 +120,22 @@
 
 ## ▸ ВИЗУАЛЬНОЕ_РЕЗЮМЕ
 
-\<p align="center">   \<img src="./assets/kate_resume_comic_ru.png" alt="Катя — визуальное резюме" width="100%" style="max-width: 800px; border-radius: 8px; box-shadow: 0 4px 24px rgba(0, 240, 255, 0.15);" /> \</p>
+<p align="center">
+  <img src="./assets/kate_resume_comic_ru.png" alt="Катя — визуальное резюме" width="100%" style="max-width: 800px; border-radius: 8px; box-shadow: 0 4px 24px rgba(0, 240, 255, 0.15);" />
+</p>
 
 ---
 
 ## ▸ КОНТАКТЫ
 
-\<p align="center">   \<a href="[https://github.com/ekatmoz88-alt](https://github.com/ekatmoz88-alt)" target="\_blank" rel="noopener noreferrer">     \<img src="[https://img.shields.io/badge/GitHub-0a0e1a?style=for-the-badge&logo=github&logoColor=00F0FF](https://img.shields.io/badge/GitHub-0a0e1a?style=for-the-badge\&logo=github\&logoColor=00F0FF)" alt="GitHub" />   \</a>   \<a href="[https://www.linkedin.com/in/kate-motsar-b56974267/](https://www.linkedin.com/in/kate-motsar-b56974267/)" target="\_blank" rel="noopener noreferrer">     \<img src="[https://img.shields.io/badge/LinkedIn-0a0e1a?style=for-the-badge&logo=linkedin&logoColor=00F0FF](https://img.shields.io/badge/LinkedIn-0a0e1a?style=for-the-badge\&logo=linkedin\&logoColor=00F0FF)" alt="LinkedIn" />   \</a>   \<a href="[https://github-profile-dashboard-vite.vercel.app/](https://github-profile-dashboard-vite.vercel.app/)" target="\_blank" rel="noopener noreferrer">     \<img src="[https://img.shields.io/badge/Портфолио-0a0e1a?style=for-the-badge&logo=vercel&logoColor=00F0FF](https://img.shields.io/badge/Портфолио-0a0e1a?style=for-the-badge\&logo=vercel\&logoColor=00F0FF)" alt="Портфолио" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/ekatmoz88-alt" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-0a0e1a?style=for-the-badge&logo=github&logoColor=00F0FF" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/kate-motsar-b56974267/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-0a0e1a?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" />
+  </a>
+  <a href="https://github-profile-dashboard-vite.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Портфолио-0a0e1a?style=for-the-badge&logo=vercel&logoColor=00F0FF" alt="Портфолио" />
+  </a>
+</p>
