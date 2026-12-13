@@ -54,7 +54,7 @@ const kate = {
 ## ▸ VISUAL.RESUME // визуальное резюме
 
 <p align="center">
-  <img src="./assets/kate_resume_comic_en.png" alt="Кейт — визуальное резюме" width="100%" style="max-width: 800px; border-radius: 8px;" />
+  <img src="./assets/kate_resume_comicру.png" alt="Кейт — визуальное резюме" width="100%" style="max-width: 800px; border-radius: 8px;" />
 </p>
 
 ## ▸ COMMUNITY.JOIN // контакты
