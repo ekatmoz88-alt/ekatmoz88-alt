@@ -2,15 +2,17 @@
 
 # KATE MOTSAR
 
-**TECHNICAL WRITER · SYSTEMS ANALYST · AI AGENT QA**
+**AI WORKFLOW INVESTIGATION & VALIDATION**  
+*AI workflow investigation · Technical claim verification · Documentation quality*
 
-### 🎬 Cinematic Portfolio Experience
+### 🎬 Cinematic Portfolio
+
 <p align="center">
   <a href="https://ekatmoz88-alt.github.io/ekatmoz88-alt/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/▶_WATCH_CINEMATIC_INTRO-0a0e1a?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=1d0d3d" alt="Watch Cinematic Intro" />
   </a>
   <br>
-  <sub><i>15-second animated intro · optional user-activated synthesized audio</i></sub>
+  <sub>15-second animated intro · optional synthesized audio</sub>
 </p>
 
 <p align="center">
@@ -19,88 +21,121 @@
 
 ---
 
-## ▸ ABOUT.ME // overview
+## ▸ PROFESSIONAL_PROFILE
 
-```javascript
-const kate = {
-  role: "Technical Writer · Systems Analyst · AI Agent QA",
-  focus: ["Code Investigation", "API Contracts", "System Architecture", "Docs-as-Code"],
-  tools: ["OpenAPI", "SQL", "Python", "JSON Schema", "Git", "Postman", "MCP"],
-  motto: "Evidence first. Make complex systems understandable."
-};
-```
+I investigate software systems and validate the outputs of AI agents.
 
-I examine source code, data schemas, and runtime logs to produce verifiable technical documentation. I build deterministic verification workflows for AI agents so every statement is backed by code, tests, or CI runs.
+My work is not just about obtaining an answer from AI. It is about determining what the answer is based on and whether the available evidence supports it.
 
----
+I examine:
 
-## ▸ TOP_PROJECTS.LIVE // selected work
+- **Technical claims:** whether AI-generated conclusions match source code, configuration, and specifications.
+- **Documentation and diagrams:** whether AI-generated descriptions and diagrams accurately represent the system.
+- **AI agent workflows:** whether workflow stages execute as intended, data is passed correctly, and original requirements are preserved.
+- **Verification results:** whether conclusions are supported by tests, CI results, and other available technical evidence.
 
-🔍 **AI Claim Verification** — Python verifier checking technical claims against source files, Git revisions, JSON Schema, tests, and CI evidence.
+I distinguish verified facts, source-based findings, assumptions, and information that has not been verified.
 
-📜 **API Documentation Portfolio** — REST/OpenAPI 3.1 and SOAP/WSDL contracts, with Spectral and Redocly CLI checks.
-
-🏗️ **Architecture Case Studies** — source-based C4 and protocol studies covering RUDP, infotainment services, embedded TLS, and routing.
-
-🗄️ **Oracle Global11** — relational and OLAP data models, data dictionary, and Oracle DMRS metadata analysis.
-
-🌐 **PPO Territory and Deshifrator workstation** — documentation treats them as separate systems; relationships are described only where supported by evidence.
-
-📡 **Network Schedule** — SpaceWire/Ethernet topology and time-slot scheduling specifications.
-
-⚙️ **UMMS Local SOAP Stand** — legacy SOAP reverse engineering, local Python Mock with 12 handlers, and focused Unit/Contract tests. The Contract test covers searchPersonFile; full XSD validation and compatibility with a production server are not established.
+**Core principle: AI can propose a conclusion, but evidence must support its accuracy.**
 
 ---
 
-## ▸ STACK.LOADED // toolkit
+## ▸ SELECTED_PROJECTS
 
-<p align="center">
-<img src="https://img.shields.io/badge/OpenAPI_3.1-00F0FF?style=flat-square&logo=openapi-initiative&logoColor=0a0e1a" alt="OpenAPI" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/SQL-00F0FF?style=flat-square&logo=postgresql&logoColor=0a0e1a" alt="SQL" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/Postman-FF6C32?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
-<img src="https://img.shields.io/badge/Spectral%2FRedocly-7C3AED?style=flat-square&logoColor=white" alt="Docs-as-Code" />
-</p>
+🔍 **AI Claim Verification** — a tool for checking AI-generated technical claims against source files, Git revisions, JSON Schema, tests, and CI artifacts. The final status is determined by verification logic, not by the language model's response alone.
 
-- **API & formats:** REST, SOAP, OpenAPI 3.1, WSDL/XSD, Protobuf, JSON Schema
-- **Data & code:** SQL, PostgreSQL, Oracle, SQLite, Python, C/C++, C#/.NET
-- **Docs-as-Code & QA:** Git, GitHub Actions, Spectral, Redocly CLI, Pytest, Postman, MCP
+📜 **API Documentation Portfolio** — REST API documentation using OpenAPI 3.1 and SOAP/WSDL contracts. Includes documentation quality checks with Spectral and Redocly CLI.
+
+🏗️ **Architecture Case Studies** — investigation of software architecture and protocols based on available source materials. Cases cover RUDP Emulator, Infotainment Services, Embedded TLS / WolfSSL, and Valhalla Routing Engine.
+
+🗄️ **Oracle Global11** — documentation of relational data models, data dictionaries, OLAP design, and Oracle DMRS metadata.
+
+🌐 **PPO Territory and Deshifrator Workstation** — investigation of two separate software systems. The documentation describes their structures, components, and integrations without treating unsupported relationships as established facts.
+
+📡 **Network Schedule** — technical documentation of a network model: SpaceWire/Ethernet, packet transfer, wormhole routing, deadlock analysis, and time-slot modeling constraints.
+
+⚙️ **UMMS Local SOAP Stand** — a local SOAP 1.1 test stand for investigating client interactions. Includes a Python Mock with 12 handlers and focused tests. The contract test covers `searchPersonFile`. Full XSD validation and compatibility with the production server have not been established.
 
 ---
 
-## ▸ AGENT.QA // quality gates
+## ▸ WORKING_METHOD
+
+My approach is based on comparing multiple sources rather than relying on a single AI response.
+
+1. **Investigation** — examine source code, configuration, contracts, and technical documentation.
+2. **Comparison** — check whether descriptions, diagrams, and claims match the available sources.
+3. **Workflow analysis** — examine execution stages, inputs and outputs, data handoffs, and error handling.
+4. **Verification** — use tests, static checks, CI, and local test environments where available.
+5. **Reporting** — separate verified facts, identified discrepancies, and questions for which evidence is insufficient.
+
+An unverified statement does not become a fact just because an AI system expresses it confidently.
+
+---
+
+## ▸ TOOLS_AND_TECHNOLOGIES
+
+**APIs and contracts**
+
+- REST, SOAP, OpenAPI 3.1, WSDL, XSD
+- JSON Schema, Protobuf
+
+**Systems and data analysis**
+
+- SQL, PostgreSQL, Oracle, SQLite
+- Python, C/C++, C#/.NET
+
+**Documentation and verification**
+
+- Markdown, Docs-as-Code
+- Git, GitHub Actions
+- Spectral, Redocly CLI
+- Pytest, Postman
+
+**AI and automation**
+
+- AI agents and multi-stage workflows
+- Local and remote LLMs
+- MCP and integration tools
+- Comparing AI outputs with technical sources
+
+This list reflects technologies used across the portfolio projects; it does not imply the same level of hands-on experience with every tool.
+
+---
+
+## ▸ QUALITY_CRITERIA
+
+When reviewing AI workflows and technical outputs, I assess:
 
 ```text
-[✓] Task completion  — were all requested artifacts delivered?
-[✓] Factual accuracy — are statements grounded in repository evidence?
-[✓] Tool usage       — were APIs and integrations used correctly?
-[✓] Verification     — were tests and relevant edge cases checked?
-[✓] Audit trail      — are logs, hashes, or test outputs available?
-
->> RULE: no evidence — no verified status.
+[01] Completeness      — were the stated requirements met?
+[02] Accuracy          — are claims supported by evidence?
+[03] Consistency       — do the results contradict one another?
+[04] Correctness       — are data and errors handled properly?
+[05] Traceability       — can the verification process be reconstructed?
 ```
+
+**Rule:** when evidence is insufficient, the result is marked as "not verified" rather than assumed to be correct.
 
 ---
 
-## ▸ VISUAL.RESUME // workflow in 4 frames
+## ▸ VISUAL_RESUME
 
 <p align="center">
-<img src="./assets/kate_resume_comic_en.png" alt="Kate — Visual Resume" width="100%" style="max-width: 800px; border-radius: 8px; box-shadow: 0 4px 24px rgba(0, 240, 255, 0.15);" />
+  <img src="./assets/kate_resume_comic_en.png" alt="Kate — Visual Resume" width="100%" style="max-width: 800px; border-radius: 8px; box-shadow: 0 4px 24px rgba(0, 240, 255, 0.15);" />
 </p>
 
 ---
 
-## ▸ COMMUNITY.JOIN // connect
+## ▸ CONTACT
 
 <p align="center">
-<a href="https://github.com/ekatmoz88-alt" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/GitHub-0a0e1a?style=for-the-badge&logo=github&logoColor=00F0FF" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/kate-motsar-b56974267/" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/LinkedIn-0a0e1a?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" />
-</a>
-<a href="https://github-profile-dashboard-vite.vercel.app/" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/badge/Dashboard-0a0e1a?style=for-the-badge&logo=vercel&logoColor=00F0FF" alt="Dashboard" />
-</a>
+  <a href="https://github.com/ekatmoz88-alt" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-0a0e1a?style=for-the-badge&logo=github&logoColor=00F0FF" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/kate-motsar-b56974267/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-0a0e1a?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" />
+  </a>
+  <a href="https://github-profile-dashboard-vite.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Portfolio-0a0e1a?style=for-the-badge&logo=vercel&logoColor=00F0FF" alt="Portfolio" />
+  </a>
 </p>
