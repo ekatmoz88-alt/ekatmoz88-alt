@@ -1,52 +1,66 @@
-КЕЙТ МОЦАРЬ
+![Баннер портфолио](./assets/profile-hero.svg)
 
-СИСТЕМНЫЙ АНАЛИТИК · AI QA · АРХИТЕКТОР ДОКУМЕНТАЦИИ
-Анализ программных систем · API-контракты · Исследование кода · Docs-as-Code
+# КЕЙТ МОЦАРЬ
+
+**ТЕХНИЧЕСКИЙ ПИСАТЕЛЬ · СИСТЕМНЫЙ АНАЛИТИК · AI AGENT QA**
+
 [English](README.md) · [Русский](README.ru.md) · [Витрина проектов](https://github-profile-dashboard-vite.vercel.app/)
 
-▸ ABOUT.ME // обо мне
+---
 
-js
+## ▸ ABOUT.ME // обо мне
+
+```javascript
 const kate = {
-  role: "Системный аналитик · AI QA · Технический писатель",
+  role: "Технический писатель · Системный аналитик · AI Agent QA",
   focus: ["Анализ исходного кода", "API-контракты", "Архитектура ПО", "Docs-as-Code"],
   tools: ["OpenAPI", "SQL", "Python", "JSON Schema", "Git", "Postman", "MCP"],
   motto: "Сначала доказательства. Сложное — понятным языком."
 };
-Используйте код с осторожностью.
-Исследую архитектуру информационных систем по исходному коду, схемам баз данных и результатам выполнения. Разрабатываю детерминированные методы проверки ответов ИИ с привязкой к коммитам, автотестам и CI-пайплайнам.
+```
 
-▸ TOP_PROJECTS.LIVE // избранные проекты
+Исследую программные системы по исходному коду, схемам данных и результатам выполнения. Создаю проверяемую техническую документацию и детерминированные методы проверки ответов ИИ с привязкой к исходным файлам, Git-ревизиям, тестам и CI.
 
-• [AI Claim Verification](https://github.com/ekatmoz88-alt/ai-claim-verification) — Python-проект для проверки технических утверждений ИИ по исходным файлам, Git-ревизиям, схемам, тестам и CI-доказательствам.
-• [API Documentation Portfolio](https://ekatmoz88-alt.github.io/api-docs-portfolio-v2/) · [репозиторий](https://github.com/ekatmoz88-alt/api-docs-portfolio-v2) — REST/OpenAPI 3.1 и SOAP/WSDL, проверка спецификаций через Spectral и Redocly CLI.
-• [Architecture Case Studies](https://github-profile-dashboard-vite.vercel.app/architecture-case-studies.html) — архитектурные исследования C4 и протоколов на основе исходного кода: RUDP, infotainment, embedded TLS и routing.
-• [Oracle Global11](https://ekatmoz88-alt.github.io/global11-demo-data-platform/) · [репозиторий](https://github.com/ekatmoz88-alt/global11-demo-data-platform) — реляционная и OLAP-модели, словарь данных и анализ метаданных Oracle DMRS.
-• [Территория и Дешифратор](https://ekatmoz88-alt.github.io/territory-descriptor-unified/) · [репозиторий](https://github.com/ekatmoz88-alt/territory-descriptor-unified) — документация архитектуры системы, интеграционных границ и рабочих мест.
-• [Network Schedule](https://ekatmoz88-alt.github.io/network-schedule-docs/) · [репозиторий](https://github.com/ekatmoz88-alt/network-schedule-docs) — логическая топология SpaceWire/Ethernet и документация временного планирования.
-• [UMMS Local SOAP Stand](https://github.com/ekatmoz88-alt/umms-local-stand) — reverse engineering legacy SOAP, локальный Python Mock с 12 обработчиками и Unit/Contract-тесты. Contract-тест покрывает `searchPersonFile`; полная XSD-валидация не реализована.
-[Все публичные репозитории GitHub](https://github.com/ekatmoz88-alt?tab=repositories)
+## ▸ TOP_PROJECTS.LIVE // избранные проекты
 
-▸ STACK.LOADED // инструменты
+- **[AI Claim Verification](https://github.com/ekatmoz88-alt/ai-claim-verification)** — Python-инструмент для проверки технических утверждений по исходному коду, Git-ревизиям, JSON Schema, тестам и CI-доказательствам.
+- **[API Documentation Portfolio](https://ekatmoz88-alt.github.io/api-docs-portfolio-v2/)** · [репозиторий](https://github.com/ekatmoz88-alt/api-docs-portfolio-v2) — REST/OpenAPI 3.1 и SOAP/WSDL, проверка спецификаций через Spectral и Redocly CLI.
+- **[Architecture Case Studies](https://github-profile-dashboard-vite.vercel.app/architecture-case-studies.html)** — архитектурные исследования C4 и протоколов на основе исходного кода: RUDP, infotainment, embedded TLS и routing.
+- **[Oracle Global11](https://ekatmoz88-alt.github.io/global11-demo-data-platform/)** · [репозиторий](https://github.com/ekatmoz88-alt/global11-demo-data-platform) — реляционные и OLAP-модели, словарь данных и анализ метаданных Oracle DMRS.
+- **[ППО «Территория»](https://github.com/ekatmoz88-alt/territory-descriptor-unified) и [АРМ «Дешифратор»](https://github.com/ekatmoz88-alt/territory-descriptor-unified)** — документация рассматривает их как самостоятельные системы; связи между ними описываются только при наличии подтверждений.
+- **[Network Schedule](https://ekatmoz88-alt.github.io/network-schedule-docs/)** · [репозиторий](https://github.com/ekatmoz88-alt/network-schedule-docs) — топология SpaceWire/Ethernet и спецификации временного планирования.
+- **[UMMS Local SOAP Stand](https://github.com/ekatmoz88-alt/umms-local-stand)** — исследование legacy SOAP, локальный Python Mock с 12 обработчиками и Unit/Contract-тесты. Contract-тест покрывает `searchPersonFile`; полная XSD-валидация и совместимость с промышленным сервером не подтверждены.
 
-• API и форматы: REST, SOAP, OpenAPI 3.1, WSDL/XSD, Protobuf, JSON Schema
-• Данные и код: SQL, PostgreSQL, Oracle, SQLite, Python, C/C++, C#/.NET
-• Docs-as-Code и QA: Git, GitHub Actions, Spectral, Redocly CLI, Pytest, Postman, MCP
+[Все публичные репозитории GitHub](https://github.com/ekatmoz88-alt?tab=repositories) →
 
-▸ AGENT.QA // контроль качества ИИ
+## ▸ STACK.LOADED // инструменты
 
-1. Выполнение задачи — получены ли все запрошенные артефакты.
-2. Достоверность фактов — привязаны ли выводы к файлам репозитория.
-3. Работа инструментов — корректно ли вызваны API и MCP-интеграции.
-4. Самопроверка — пройдены ли тесты и граничные сценарии.
-5. След проверки — приложены ли логи, хэши коммитов или отчёты.
-Правило: нет доказательств — нет статуса «проверено».
+- **API и форматы:** REST, SOAP, OpenAPI 3.1, WSDL/XSD, Protobuf, JSON Schema
+- **Данные и код:** SQL, PostgreSQL, Oracle, SQLite, Python, C/C++, C#/.NET
+- **Docs-as-Code и QA:** Git, GitHub Actions, Spectral, Redocly CLI, Pytest, Postman, MCP
 
-▸ VISUAL.RESUME // подход к работе в 4 кадрах
+## ▸ AGENT.QA // контроль качества ИИ
 
+```text
+[✓] Выполнение задачи — все ли запрошенные артефакты подготовлены?
+[✓] Достоверность фактов — подтверждены ли утверждения материалами репозитория?
+[✓] Работа инструментов — корректно ли использованы API и интеграции?
+[✓] Проверка — выполнены ли тесты и проверены ли граничные случаи?
+[✓] След аудита — доступны ли логи, хэши и результаты проверок?
 
-▸ COMMUNITY.JOIN // контакты
+>> ПРАВИЛО: нет доказательств — нет статуса «проверено».
+```
 
-• [GitHub](https://github.com/ekatmoz88-alt)
-• [LinkedIn](https://www.linkedin.com/in/kate-motsar-b56974267/)
-• [Витрина проектов](https://github-profile-dashboard-vite.vercel.app/)
+## ▸ VISUAL.RESUME // визуальное резюме
+
+<p align="center">
+  <img src="./assets/kate_resume_comic_en.png" alt="Кейт — визуальное резюме" width="100%" style="max-width: 800px; border-radius: 8px;" />
+</p>
+
+## ▸ COMMUNITY.JOIN // контакты
+
+<p align="center">
+  <a href="https://github.com/ekatmoz88-alt">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/kate-motsar-b56974267/">LinkedIn</a> ·
+  <a href="https://github-profile-dashboard-vite.vercel.app/">Portfolio Dashboard</a>
+</p>
