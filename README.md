@@ -18,13 +18,7 @@
 ---
 
 ## ▸ ABOUT.ME // overview
-javascript
-const kate = {
-role: "Technical Writer · Systems Analyst · AI QA",
-focus: ["Code Investigation", "API Contracts", "System Architecture", "Docs-as-Code"],
-tools: ["OpenAPI", "SQL", "Python", "JSON Schema", "Git", "Postman", "MCP"],
-motto: "Evidence first. Make complex systems clear."
-};
+
 I examine source code, data schemas, and runtime logs to produce verifiable technical documentation. I build deterministic verification workflows for AI agents so every statement is backed by code, tests, or CI runs.
 
 ---
@@ -72,20 +66,3 @@ I examine source code, data schemas, and runtime logs to produce verifiable tech
 [✓] Audit trail      — are logs, hashes, or test outputs attached?
 
 >> RULE: no evidence — no verified status.
-▸ VISUAL.RESUME // workflow in 4 frames
-<p align="center">
-<img src="./assets/kate_resume_comic_en.png" alt="Kate — Visual Resume" width="100%" style="max-width: 800px; border-radius: 8px; box-shadow: 0 4px 24px rgba(0, 240, 255, 0.15);" />
-</p>
-
-▸ COMMUNITY.JOIN // connect
-<p align="center">
-<a href="https://github.com/ekatmoz88-alt">
-<img src="https://img.shields.io/badge/GitHub-0a0e1a?style=for-the-badge&logo=github&logoColor=00F0FF" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/kate-motsar-b56974267/">
-<img src="https://img.shields.io/badge/LinkedIn-0a0e1a?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" />
-</a>
-<a href="https://github-profile-dashboard-vite.vercel.app/">
-<img src="https://img.shields.io/badge/Dashboard-0a0e1a?style=for-the-badge&logo=vercel&logoColor=00F0FF" alt="Dashboard" />
-</a>
-</p>
