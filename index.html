@@ -77,7 +77,21 @@
     .ci-audio-btn:hover{background:rgba(124,58,237,0.35);box-shadow:0 0 12px rgba(124,58,237,0.3)}
     .ci-skip-btn{position:fixed;top:24px;left:50%;transform:translateX(-50%);z-index:10000;background:transparent;border:1px solid rgba(0,240,255,0.25);color:rgba(0,240,255,0.6);padding:6px 14px;border-radius:6px;font-family:'JetBrains Mono',monospace;font-size:10px;cursor:pointer;letter-spacing:1px;transition:all 0.3s ease}
     .ci-skip-btn:hover{color:#00f0ff;border-color:rgba(0,240,255,0.6)}
-    @media (max-width:768px){.ci-title-main{font-size:40px}.ci-content,.ci-scene3-container,.ci-pills-container{padding:30px}.ci-rings-container{right:20px;bottom:60px;width:140px;height:140px}.ci-pills-container{max-width:100%;bottom:230px}}
+    @media (max-width:768px){
+      .ci-title-main{font-size:clamp(28px,8vw,40px);letter-spacing:2px}
+      .ci-content{padding:30px}
+      .ci-title-container{left:30px;right:20px}
+      .ci-accent-bar{left:16px}
+      .ci-scene3-container{left:30px;right:20px}
+      .ci-role-line{font-size:12px;letter-spacing:1px;flex-wrap:wrap}
+      .ci-pills-container{left:30px;right:20px;max-width:none;bottom:190px;gap:8px;padding:0}
+      .ci-pill{font-size:9px;padding:6px 10px;letter-spacing:1px}
+      .ci-rings-container{right:20px;bottom:28px;width:112px;height:112px}
+    }
+    @media (prefers-reduced-motion: reduce){
+      #cinematic-intro-overlay{transition:none}
+      #cinematic-intro-overlay *{animation:none !important;transition:none !important}
+    }
   </style>
 </head>
 <body class="intro-lock">
@@ -245,6 +259,12 @@
   }
 
   document.getElementById('ci-skipBtn').addEventListener('click', finishIntro);
+
+  // Respect the visitor's reduced-motion preference: show the portfolio immediately.
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    finishIntro();
+    return;
+  }
 
   // SCENE 1 (0–3s)
   setTimeout(function() {
