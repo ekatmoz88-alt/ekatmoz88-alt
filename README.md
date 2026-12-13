@@ -7,7 +7,7 @@
 ### 🎬 Cinematic Portfolio Experience
 
 <p align="center">
-  <a href="https://ekatmoz88-alt.github.io/ekatmoz88-alt/" target="_blank" rel="noopener noreferrer">
+  <a href="https://ekatmoz88-alt.github.io/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/▶_WATCH_CINEMATIC_INTRO-0a0e1a?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=1d0d3d" alt="Watch Cinematic Intro" />
   </a>
   <br>
