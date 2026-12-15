@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="./README.md">English</a> · <a href="./README.ru.md">Русский</a> · <a href="https://github-profile-dashboard-vite.vercel.app/" target="_blank" rel="noopener noreferrer">Portfolio Dashboard</a>
+  <a href="./README.md">English</a> · <a href="./README.ru.md">Русский</a> · <a href="https://ekatmoz88-alt.github.io/github-profile-dashboard-vite/?role=ai-qa" target="_blank" rel="noopener noreferrer">AI Workflow Portfolio</a>
 </p>
 
 ---
@@ -42,7 +42,9 @@ I distinguish verified facts, source-based findings, assumptions, and informatio
 
 ## ▸ SELECTED_PROJECTS
 
-🔍 **AI Claim Verification** — a tool for checking AI-generated technical claims against source files, Git revisions, JSON Schema, tests, and CI artifacts. The final status is determined by verification logic, not by the language model's response alone.
+🔍 **AI Claim Verification** — a Python CLI that validates structured claim/evidence records against JSON Schema, checks local Git commit/blob/line/hash anchors, and applies ACV-METHOD 2.0 rules. It emits `verification_status`, `policy_flags`, and `publication_allowed`; it does not call an LLM, fetch external URLs, or publish to GitHub. [`Repository`](https://github.com/ekatmoz88-alt/ai-claim-verification)
+
+🤖 **Agentic AI Workbench** — an implemented prototype with five specialist roles and typed workflow artifacts. It supports deterministic demo, local Ollama, and remote LLM API modes. Its repeatable evaluation lab is a screening aid; human review remains required. [`Repository`](https://github.com/ekatmoz88-alt/agentic-ai-workbench)
 
 📜 **API Documentation Portfolio** — REST API documentation using OpenAPI 3.1 and SOAP/WSDL contracts. Includes documentation quality checks with Spectral and Redocly CLI.
 
@@ -135,7 +137,7 @@ When reviewing AI workflows and technical outputs, I assess:
   <a href="https://www.linkedin.com/in/kate-motsar-b56974267/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-0a0e1a?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" />
   </a>
-  <a href="https://github-profile-dashboard-vite.vercel.app/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-0a0e1a?style=for-the-badge&logo=vercel&logoColor=00F0FF" alt="Portfolio" />
+  <a href="https://ekatmoz88-alt.github.io/github-profile-dashboard-vite/?role=ai-qa" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Portfolio-0a0e1a?style=for-the-badge&logo=github&logoColor=00F0FF" alt="Portfolio" />
   </a>
 </p>
