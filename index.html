@@ -3,57 +3,177 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Kate Motsar — Technical Writer, Systems Analyst and AI Agent QA. API documentation, architecture and Docs-as-Code.">
-  <title>Kate Motsar — Technical Portfolio</title>
-  <link href="https://cdn.jsdelivr.net/fontsource/fonts/jetbrains-mono@latest/latin-400-normal.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/fontsource/fonts/jetbrains-mono@latest/latin-700-normal.min.css" rel="stylesheet">
+  <meta name="description" content="Kate Motsar — AI Workflow Investigation & Validation. Technical claim verification, software investigation and documentation quality.">
+  <meta name="theme-color" content="#080b18">
+  <title>Kate Motsar — AI Workflow Investigation & Validation</title>
   <style>
-    :root{color-scheme:dark;--bg:#080b18;--panel:#11182b;--line:#263451;--cyan:#48efff;--violet:#a78bff;--muted:#aab8d2}
-    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#17264a 0,transparent 42%),var(--bg);color:#f4f7ff;font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
-    body.intro-lock{overflow:hidden}
-    main{width:min(1080px,calc(100% - 36px));margin:0 auto;padding:56px 0}
-    .hero{border:1px solid var(--line);border-radius:24px;padding:34px;background:linear-gradient(135deg,#101b34,#17112b)}
-    .hero img{display:block;width:100%;height:auto;margin-bottom:24px}
-    .eyebrow{color:var(--cyan);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase}
-    h1{font-size:clamp(2rem,6vw,4rem);line-height:1.05;margin:.25em 0}
-    h2{margin:42px 0 16px;font-size:1.45rem}
-    p{color:var(--muted);max-width:760px}.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+    :root{color-scheme:dark;--bg:#080b18;--panel:#11182b;--panel2:#151d34;--line:#263451;--cyan:#48efff;--violet:#a78bff;--amber:#d4a040;--muted:#aab8d2;--white:#f4f7ff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 15% 0%,#17264a 0,transparent 42%),var(--bg);color:var(--white);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
     a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}
-    .button{border:1px solid #41627e;border-radius:999px;padding:9px 16px;color:#fff}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-    .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px}
-    .card img{width:100%;height:auto;display:block;margin-bottom:12px}
-    .card h3{margin:0 0 6px;font-size:1.05rem}.card p{font-size:.92rem;margin:0 0 12px}
-    footer{margin-top:48px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.85rem}
-
-    /* ===== CINEMATIC INTRO OVERLAY ===== */
-    #cinematic-intro-overlay{position:fixed;inset:0;z-index:9999;background:#0a0e1a;font-family:'JetBrains Mono',monospace;transition:opacity 1.5s ease,visibility 1.5s ease;overflow:hidden}
-    #cinematic-intro-overlay.fade-out{opacity:0;visibility:hidden;pointer-events:none}
-    #cinematic-intro-overlay *,#cinematic-intro-overlay *::before,#cinematic-intro-overlay *::after{margin:0;padding:0;box-sizing:border-box}
-    .ci-bg-glow{position:absolute;inset:0;pointer-events:none}
-    .ci-bg-glow::before{content:'';position:absolute;width:60%;height:80%;left:-10%;top:10%;background:radial-gradient(ellipse,rgba(29,13,61,0.6) 0%,transparent 70%);filter:blur(60px)}
-    .ci-bg-glow::after{content:'';position:absolute;width:50%;height:60%;right:-5%;top:-5%;background:radial-gradient(ellipse,rgba(13,42,58,0.5) 0%,transparent 70%);filter:blur(50px)}
-    .ci-bg-glow-amber{position:absolute;width:40%;height:50%;right:-5%;bottom:-10%;background:radial-gradient(ellipse,rgba(180,120,40,0.15) 0%,transparent 70%);filter:blur(60px);pointer-events:none}
-    .ci-grid-layer{position:absolute;inset:0;pointer-events:none}
-    .ci-grid-purple{background-image:linear-gradient(rgba(100,60,180,0.08) 1px,transparent 1px),linear-gradient(90deg,rgba(100,60,180,0.08) 1px,transparent 1px);background-size:48px 48px;animation:ci-gridP1 20s linear infinite}
-    .ci-grid-cyan{background-image:linear-gradient(rgba(0,240,255,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,240,255,0.04) 1px,transparent 1px);background-size:12px 12px;animation:ci-gridP2 25s linear infinite}
-    @keyframes ci-gridP1{0%{transform:translate(0,0)}50%{transform:translate(-12px,-8px)}100%{transform:translate(0,0)}}
-    @keyframes ci-gridP2{0%{transform:translate(0,0)}50%{transform:translate(8px,-6px)}100%{transform:translate(0,0)}}
-    .ci-scanlines{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,0,0,0.03) 2px,rgba(0,0,0,0.03) 4px)}
-    .ci-corner{position:absolute;width:40px;height:40px;z-index:10;opacity:0;animation:ci-cornerIn 0.8s ease forwards}
-    .ci-corner::before,.ci-corner::after{content:'';position:absolute;background:#00f0ff;box-shadow:0 0 8px rgba(0,240,255,0.6)}
-    .ci-corner-tl{top:24px;left:24px}.ci-corner-tl::before{width:24px;height:2px;top:0;left:0}.ci-corner-tl::after{width:2px;height:24px;top:0;left:0}
-    .ci-corner-tr{top:24px;right:24px}.ci-corner-tr::before{width:24px;height:2px;top:0;right:0}.ci-corner-tr::after{width:2px;height:24px;top:0;right:0}
-    .ci-corner-bl{bottom:24px;left:24px}.ci-corner-bl::before{width:24px;height:2px;bottom:0;left:0}.ci-corner-bl::after{width:2px;height:24px;bottom:0;left:0}
-    .ci-corner-br{bottom:24px;right:24px}.ci-corner-br::before{width:24px;height:2px;bottom:0;right:0}.ci-corner-br::after{width:2px;height:24px;bottom:0;right:0}
-    @keyframes ci-cornerIn{0%{opacity:0}100%{opacity:1}}
-    .ci-content{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;padding:60px 80px}
-    .ci-scene1{display:flex;justify-content:space-between;align-items:flex-start;opacity:0}
-    .ci-scene1-left{display:flex;align-items:center;gap:12px}
-    .ci-green-dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 6px rgba(34,197,94,0.8);animation:ci-blink 1s ease-in-out infinite}
-    @keyframes ci-blink{0%,100%{opacity:1}50%{opacity:0.3}}
-    .ci-system-online{color:#22c55e;font-size:14px;letter-spacing:1px}
-    .ci-build-text{color:#a78bfa;font-size:13px;margin-left:20px;letter-spacing:0.5px}
-    .ci-portfolio-text{color:#d4a040;font-size:13px;letter-spacing:1.5px;text-align:right}
-    .ci-accent-bar{position:absolute;left:70px;top:50%;transform:translateY(-50%);width:4px;height:0;background:linear-gradient(180deg,#7C3AED,#00F0FF);border-radius:2px;box-shadow:0 0 12px rgba(124,58,237,0.5);z-index:6;opacity:0}
-    .ci-title-container{position:absolute;left:100px
+    .wrap{width:min(1080px,calc(100% - 36px));margin:auto}
+    header{padding:26px 0;border-bottom:1px solid rgba(72,239,255,.13)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    .brand{font:700 .88rem/1.2 ui-monospace,monospace;letter-spacing:.16em;color:var(--cyan)}
+    .navlinks{display:flex;gap:20px;flex-wrap:wrap;font-size:.88rem}
+    main{padding:54px 0 70px}
+    .hero{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:24px;padding:clamp(26px,5vw,54px);background:linear-gradient(135deg,rgba(16,27,52,.97),rgba(23,17,43,.96));box-shadow:0 20px 70px rgba(0,0,0,.2)}
+    .hero:after{content:"";position:absolute;width:320px;height:320px;right:-130px;top:-150px;border-radius:50%;background:rgba(72,239,255,.09);filter:blur(35px);pointer-events:none}
+    .eyebrow{color:var(--cyan);font:700 .76rem/1.5 ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase}
+    h1{font-size:clamp(2.2rem,7vw,4.6rem);line-height:1.02;letter-spacing:-.045em;margin:16px 0}
+    h1 span{color:var(--cyan)}
+    .lead{max-width:760px;color:var(--muted);font-size:clamp(1rem,2vw,1.15rem)}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid #41627e;border-radius:999px;padding:10px 17px;color:var(--white);font-size:.9rem}
+    .btn.primary{background:linear-gradient(100deg,rgba(72,239,255,.15),rgba(167,139,255,.15));border-color:var(--cyan)}
+    section{margin-top:48px}
+    h2{font-size:1.45rem;margin:0 0 16px}
+    .section-note{color:var(--muted);max-width:760px;margin-top:-6px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}
+    .card{background:linear-gradient(145deg,var(--panel),#0e1425);border:1px solid var(--line);border-radius:17px;padding:19px;min-height:150px}
+    .card .tag{font:700 .7rem ui-monospace,monospace;letter-spacing:.1em;color:var(--violet);text-transform:uppercase}
+    .card h3{font-size:1.02rem;margin:9px 0 7px}
+    .card p{font-size:.9rem;color:var(--muted);margin:0 0 12px}
+    .card a{font-size:.88rem}
+    .method{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px;counter-reset:step}
+    .method-item{border-left:2px solid var(--cyan);padding:4px 12px 8px;background:rgba(17,24,43,.55)}
+    .method-item b{display:block;color:var(--white);margin-bottom:4px}
+    .method-item span{font-size:.88rem;color:var(--muted)}
+    .principle{border:1px solid rgba(167,139,255,.35);border-radius:16px;padding:20px 22px;background:rgba(167,139,255,.06);color:#e8e1ff}
+    footer{border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted);font-size:.86rem}
+    footer .foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    /* 15-second intro */
+    body.intro-lock{overflow:hidden}
+    #intro{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;overflow:hidden;background:#080b18;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;transition:opacity 1s ease,visibility 1s ease}
+    #intro.dismissed{opacity:0;visibility:hidden;pointer-events:none}
+    .intro-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(100,60,180,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(72,239,255,.06) 1px,transparent 1px);background-size:46px 46px;mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent);animation:grid-drift 12s ease-in-out infinite}
+    @keyframes grid-drift{50%{transform:translate(-12px,-8px)}}
+    .intro-glow{position:absolute;width:55vw;height:55vw;max-width:600px;max-height:600px;border-radius:50%;background:radial-gradient(circle,rgba(70,50,150,.25),transparent 68%);filter:blur(15px)}
+    .intro-frame{position:absolute;inset:24px;border:1px solid rgba(72,239,255,.2);pointer-events:none}
+    .intro-frame:before,.intro-frame:after{content:"";position:absolute;width:34px;height:34px;border-color:var(--cyan);border-style:solid}
+    .intro-frame:before{left:-1px;top:-1px;border-width:2px 0 0 2px}.intro-frame:after{right:-1px;bottom:-1px;border-width:0 2px 2px 0}
+    .intro-scenes{position:relative;width:min(900px,calc(100% - 48px));min-height:260px;display:grid;place-items:center;text-align:center;padding:35px}
+    .scene{position:absolute;max-width:100%;opacity:0;animation-fill-mode:both}
+    .scene.one{animation:scene-in 2.5s ease 0s both}
+    .scene.two{animation:scene-in 2.5s ease 4.2s both}
+    .scene.three{animation:scene-in 2.8s ease 8.5s both}
+    .scene h1{font-size:clamp(2rem,7vw,4.8rem);letter-spacing:.12em;margin:0 0 15px;color:var(--cyan);text-shadow:0 0 26px rgba(72,239,255,.28)}
+    .scene p{margin:0;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;font-size:clamp(.7rem,2vw,.95rem)}
+    .scene .big{font-size:clamp(1.2rem,3vw,2rem);line-height:1.8;color:var(--white)}
+    .scene .accent{color:var(--cyan)}
+    @keyframes scene-in{0%{opacity:0;transform:translateY(14px)}12%,78%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-8px)}}
+    .intro-controls{position:absolute;right:42px;bottom:40px;display:flex;gap:10px;z-index:2}
+    .intro-btn{border:1px solid rgba(170,184,210,.35);background:rgba(8,11,24,.75);color:var(--muted);border-radius:999px;padding:9px 14px;font:inherit;font-size:.72rem;letter-spacing:.08em;cursor:pointer}
+    .intro-btn:hover{border-color:var(--cyan);color:var(--cyan)}
+    .progress{position:absolute;bottom:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--violet),var(--cyan));transform:scaleX(0);transform-origin:left;animation:progress 15s linear forwards}
+    @keyframes progress{to{transform:scaleX(1)}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#intro{display:none!important}body.intro-lock{overflow:auto}.scene,.intro-grid,.progress{animation:none!important}}
+    @media(max-width:600px){.nav{align-items:flex-start}.navlinks{gap:12px}.intro-frame{inset:12px}.intro-controls{right:22px;bottom:24px}.intro-scenes{min-height:220px;padding:18px}}
+  </style>
+</head>
+<body class="intro-lock">
+  <div id="intro" role="dialog" aria-label="Portfolio introduction">
+    <div class="intro-grid"></div><div class="intro-glow"></div><div class="intro-frame"></div>
+    <div class="intro-scenes">
+      <div class="scene one"><h1>KATE MOTSAR</h1><p>AI Workflow Investigation &amp; Validation</p></div>
+      <div class="scene two"><div class="big">Investigate the system.<br><span class="accent">Check the evidence.</span><br>Verify the result.</div></div>
+      <div class="scene three"><h1 class="accent">EVIDENCE FIRST</h1><p>Technical claims · AI workflows · Documentation quality</p></div>
+    </div>
+    <div class="intro-controls">
+      <button class="intro-btn" id="sound-toggle" type="button" aria-pressed="false">SOUND: OFF</button>
+      <button class="intro-btn" id="skip-intro" type="button">SKIP INTRO →</button>
+    </div>
+    <div class="progress"></div>
+  </div>
+  <header><div class="wrap nav">
+    <a class="brand" href="#top">KM / TECHNICAL PORTFOLIO</a>
+    <nav class="navlinks" aria-label="Main navigation"><a href="#work">Projects</a><a href="#method">Method</a><a href="#contact">Contact</a></nav>
+  </div></header>
+  <main class="wrap" id="top">
+    <div class="hero">
+      <div class="eyebrow">AI Workflow Investigation &amp; Validation</div>
+      <h1>Kate <span>Motsar</span></h1>
+      <p class="lead">I investigate software systems and validate AI-generated technical outputs. I compare claims with source code, configuration, contracts and test evidence — and clearly separate verified facts from assumptions.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://ekatmoz88-alt.github.io/github-profile-dashboard-vite/?role=ai-qa">Open AI Workflow Portfolio ↗</a>
+        <a class="btn" href="https://github.com/ekatmoz88-alt">GitHub Profile ↗</a>
+        <a class="btn" href="https://www.linkedin.com/in/kate-motsar-b56974267/">LinkedIn ↗</a>
+      </div>
+    </div>
+    <section id="work">
+      <h2>Selected Projects</h2>
+      <p class="section-note">Examples of investigation, workflow design and technical verification. Each project has its own scope and evidence limits.</p>
+      <div class="grid">
+        <article class="card"><div class="tag">01 / Verification</div><h3>AI Claim Verification</h3><p>Python CLI for validating structured claim/evidence records and local Git source anchors. No LLM calls or automatic publishing.</p><a href="https://github.com/ekatmoz88-alt/ai-claim-verification">Repository ↗</a></article>
+        <article class="card"><div class="tag">02 / Agent workflows</div><h3>Agentic AI Workbench</h3><p>Prototype with five specialist roles, typed workflow artifacts, deterministic mode, local Ollama and remote LLM support.</p><a href="https://github.com/ekatmoz88-alt/agentic-ai-workbench">Repository ↗</a></article>
+        <article class="card"><div class="tag">03 / API contracts</div><h3>API Documentation Portfolio</h3><p>REST documentation with OpenAPI 3.1 and SOAP/WSDL contracts, with Spectral and Redocly quality checks.</p><a href="https://ekatmoz88-alt.github.io/api-docs-portfolio-v2/">Open portfolio ↗</a></article>
+        <article class="card"><div class="tag">04 / System investigation</div><h3>Architecture Case Studies</h3><p>Source-based investigation of software architecture and protocols, including RUDP, embedded TLS and routing.</p><a href="https://github.com/ekatmoz88-alt">Browse repositories ↗</a></article>
+        <article class="card"><div class="tag">05 / Data models</div><h3>Oracle Global11</h3><p>Documentation of relational data models, data dictionaries, OLAP design and Oracle DMRS metadata.</p><a href="https://github.com/ekatmoz88-alt">Browse repositories ↗</a></article>
+        <article class="card"><div class="tag">06 / Legacy systems</div><h3>PPO Territory &amp; Deshifrator</h3><p>Investigation of two separate software systems, documenting structures and integrations without assuming unsupported links.</p><a href="https://github.com/ekatmoz88-alt/territory-descriptor-unified">Unified documentation ↗</a></article>
+        <article class="card"><div class="tag">07 / Network model</div><h3>Network Schedule</h3><p>Technical model covering SpaceWire/Ethernet, packet transfer, wormhole routing and deadlock constraints.</p><a href="https://github.com/ekatmoz88-alt">Browse repositories ↗</a></article>
+        <article class="card"><div class="tag">08 / SOAP testing</div><h3>UMMS Local SOAP Stand</h3><p>Local SOAP 1.1 test stand with a Python mock and focused tests. Production-server compatibility is not established.</p><a href="https://umms-soap-reference.vercel.app/">Open reference ↗</a></article>
+      </div>
+    </section>
+    <section id="method">
+      <h2>Working Method</h2>
+      <div class="method">
+        <div class="method-item"><b>01 / Investigate</b><span>Inspect source code, configuration, contracts and documentation.</span></div>
+        <div class="method-item"><b>02 / Compare</b><span>Check whether descriptions and AI claims match available sources.</span></div>
+        <div class="method-item"><b>03 / Trace</b><span>Follow workflow stages, inputs, outputs and error handling.</span></div>
+        <div class="method-item"><b>04 / Verify</b><span>Use tests, static checks, CI and local test environments.</span></div>
+        <div class="method-item"><b>05 / Report</b><span>Separate confirmed facts, discrepancies and unknowns.</span></div>
+      </div>
+    </section>
+    <section><div class="principle"><strong>Evidence first.</strong> An AI-generated conclusion is only a proposal until technical evidence supports it. If evidence is insufficient, the result stays marked as not verified.</div></section>
+  </main>
+  <footer id="contact"><div class="wrap foot"><span>Kate Motsar · Technical Portfolio</span><span><a href="mailto:ekatmoz88@gmail.com">Email</a> · <a href="https://github.com/ekatmoz88-alt">GitHub</a> · <a href="https://www.linkedin.com/in/kate-motsar-b56974267/">LinkedIn</a></span></div></footer>
+  <script>
+    (function(){
+      var overlay=document.getElementById('intro');
+      var body=document.body;
+      var dismissed=false;
+      var audioContext=null;
+      var soundEnabled=false;
+      var soundTimer=null;
+      function stopSound(){
+        if(soundTimer){clearInterval(soundTimer);soundTimer=null;}
+        if(audioContext){audioContext.close().catch(function(){});audioContext=null;}
+      }
+      function beep(){
+        if(!soundEnabled||!audioContext)return;
+        var osc=audioContext.createOscillator();
+        var gain=audioContext.createGain();
+        osc.type='sine';osc.frequency.value=660;
+        gain.gain.setValueAtTime(0.0001,audioContext.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.035,audioContext.currentTime+0.025);
+        gain.gain.exponentialRampToValueAtTime(0.0001,audioContext.currentTime+0.18);
+        osc.connect(gain);gain.connect(audioContext.destination);
+        osc.start();osc.stop(audioContext.currentTime+0.2);
+      }
+      function dismiss(){
+        if(dismissed)return;
+        dismissed=true;overlay.classList.add('dismissed');body.classList.remove('intro-lock');stopSound();
+        window.setTimeout(function(){if(overlay.parentNode)overlay.parentNode.removeChild(overlay);},1100);
+      }
+      document.getElementById('skip-intro').addEventListener('click',dismiss);
+      document.addEventListener('keydown',function(e){if(e.key==='Escape')dismiss();});
+      document.getElementById('sound-toggle').addEventListener('click',function(){
+        var button=this;
+        if(!soundEnabled){
+          var AudioCtx=window.AudioContext||window.webkitAudioContext;
+          if(!AudioCtx){button.textContent='SOUND UNAVAILABLE';return;}
+          audioContext=new AudioCtx();
+          if(audioContext.state==='suspended')audioContext.resume();
+          soundEnabled=true;button.textContent='SOUND: ON';button.setAttribute('aria-pressed','true');beep();
+          soundTimer=window.setInterval(beep,1800);
+        }else{
+          soundEnabled=false;button.textContent='SOUND: OFF';button.setAttribute('aria-pressed','false');stopSound();
+        }
+      });
+      if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){dismiss();return;}
+      window.setTimeout(dismiss,15000);
+    })();
+  </script>
+</body>
+</html>
