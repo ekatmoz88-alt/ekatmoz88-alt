@@ -2,8 +2,8 @@
 
 # KATE MOTSAR
 
-**AI WORKFLOW INVESTIGATION & VALIDATION**  
-*AI workflow investigation · Technical claim verification · Documentation quality*
+**SYSTEMS ANALYST**  
+*Software Systems Analysis · Architecture & Data · AI Systems Verification*
 
 ### 🎬 Cinematic Portfolio
 
@@ -16,27 +16,23 @@
 </p>
 
 <p align="center">
-  <a href="./README.md">English</a> · <a href="./README.ru.md">Русский</a> · <a href="https://ekatmoz88-alt.github.io/github-profile-dashboard-vite/?role=ai-qa" target="_blank" rel="noopener noreferrer">AI Workflow Portfolio</a>
+  <a href="./README.md">English</a> · <a href="./README.ru.md">Русский</a> · <a href="https://ekatmoz88-alt.github.io/github-profile-dashboard-vite/" target="_blank" rel="noopener noreferrer">Systems Analysis Portfolio</a>
 </p>
 
 ---
 
 ## ▸ PROFESSIONAL_PROFILE
 
-I investigate software systems and validate the outputs of AI agents.
+I am a **Systems Analyst** focused on understanding how software systems work, how their components exchange data, and whether their documented behavior matches the available technical evidence.
 
-My work is not just about obtaining an answer from AI. It is about determining what the answer is based on and whether the available evidence supports it.
+I work across:
+- **Requirements and behavior:** clarify system behavior, constraints, inputs, outputs, and expected results.
+- **Architecture and integrations:** investigate components, dependencies, interfaces, protocols, and data flows.
+- **Data analysis:** examine relational models, database structures, dictionaries, and SQL-based data access.
+- **API analysis:** work with REST, SOAP, OpenAPI, WSDL, XML, and JSON contracts.
+- **AI systems verification:** evaluate AI-generated technical claims and agent workflows against source code, tests, configuration, and CI evidence.
 
-I examine:
-
-- **Technical claims:** whether AI-generated conclusions match source code, configuration, and specifications.
-- **Documentation and diagrams:** whether AI-generated descriptions and diagrams accurately represent the system.
-- **AI agent workflows:** whether workflow stages execute as intended, data is passed correctly, and original requirements are preserved.
-- **Verification results:** whether conclusions are supported by tests, CI results, and other available technical evidence.
-
-I distinguish verified facts, source-based findings, assumptions, and information that has not been verified.
-
-**Core principle: AI can propose a conclusion, but evidence must support its accuracy.**
+I distinguish confirmed facts, source-based findings, assumptions, and items that have not been verified.
 
 ---
 
@@ -46,74 +42,66 @@ I distinguish verified facts, source-based findings, assumptions, and informatio
 
 🤖 **Agentic AI Workbench** — an implemented prototype with five specialist roles and typed workflow artifacts. It supports deterministic demo, local Ollama, and remote LLM API modes. Its repeatable evaluation lab is a screening aid; human review remains required. [`Repository`](https://github.com/ekatmoz88-alt/agentic-ai-workbench)
 
-📜 **API Documentation Portfolio** — REST API documentation using OpenAPI 3.1 and SOAP/WSDL contracts. Includes documentation quality checks with Spectral and Redocly CLI.
+🏗️ **Software Architecture Case Studies** — source-based investigation of system components, dependencies, protocols, and data flows. Cases cover RUDP Emulator, Infotainment Services, Embedded TLS / WolfSSL, and Valhalla Routing Engine.
 
-🏗️ **Architecture Case Studies** — investigation of software architecture and protocols based on available source materials. Cases cover RUDP Emulator, Infotainment Services, Embedded TLS / WolfSSL, and Valhalla Routing Engine.
-
-🗄️ **Oracle Global11** — documentation of relational data models, data dictionaries, OLAP design, and Oracle DMRS metadata.
+🗄️ **Oracle Global11** — analysis and documentation of relational data models, data dictionaries, OLAP design, and Oracle DMRS metadata.
 
 🌐 **PPO Territory and Deshifrator Workstation** — investigation of two separate software systems. The documentation describes their structures, components, and integrations without treating unsupported relationships as established facts.
 
-📡 **Network Schedule** — technical documentation of a network model: SpaceWire/Ethernet, packet transfer, wormhole routing, deadlock analysis, and time-slot modeling constraints.
-
 ⚙️ **UMMS Local SOAP Stand** — a local SOAP 1.1 test stand for investigating client interactions. Includes a Python Mock with 12 handlers and focused tests. The contract test covers `searchPersonFile`. Full XSD validation and compatibility with the production server have not been established.
+
+📜 **API Documentation Portfolio** — REST API documentation using OpenAPI 3.1 and SOAP/WSDL contracts, with documentation quality checks using Spectral and Redocly CLI.
 
 ---
 
-## ▸ WORKING_METHOD
+## ▸ SYSTEMS_ANALYSIS_METHOD
 
-My approach is based on comparing multiple sources rather than relying on a single AI response.
+1. **Understand the problem** — identify goals, actors, requirements, constraints, and expected system behavior.
+2. **Investigate the system** — examine source code, architecture, configuration, contracts, database structures, and technical documentation.
+3. **Trace data and interactions** — map interfaces, inputs and outputs, dependencies, and error handling.
+4. **Validate findings** — compare conclusions with tests, static checks, CI, and local test environments where available.
+5. **Document the result** — separate verified facts, discrepancies, assumptions, and open questions.
 
-1. **Investigation** — examine source code, configuration, contracts, and technical documentation.
-2. **Comparison** — check whether descriptions, diagrams, and claims match the available sources.
-3. **Workflow analysis** — examine execution stages, inputs and outputs, data handoffs, and error handling.
-4. **Verification** — use tests, static checks, CI, and local test environments where available.
-5. **Reporting** — separate verified facts, identified discrepancies, and questions for which evidence is insufficient.
-
-An unverified statement does not become a fact just because an AI system expresses it confidently.
+An AI-generated explanation is a hypothesis until it is supported by evidence.
 
 ---
 
 ## ▸ TOOLS_AND_TECHNOLOGIES
 
-**APIs and contracts**
-
-- REST, SOAP, OpenAPI 3.1, WSDL, XSD
-- JSON Schema, Protobuf
-
 **Systems and data analysis**
-
+- Requirements and system behavior analysis
 - SQL, PostgreSQL, Oracle, SQLite
 - Python, C/C++, C#/.NET
 
-**Documentation and verification**
+**APIs and integration**
+- REST, SOAP, OpenAPI 3.1, WSDL, XSD
+- JSON Schema, XML, Protobuf
 
+**Modeling and documentation**
+- Data models, architecture diagrams, UML
 - Markdown, Docs-as-Code
 - Git, GitHub Actions
-- Spectral, Redocly CLI
+
+**Testing and AI verification**
 - Pytest, Postman
-
-**AI and automation**
-
+- Spectral, Redocly CLI
 - AI agents and multi-stage workflows
-- Local and remote LLMs
-- MCP and integration tools
-- Comparing AI outputs with technical sources
+- Local and remote LLMs; evidence-based output review
 
 This list reflects technologies used across the portfolio projects; it does not imply the same level of hands-on experience with every tool.
 
 ---
 
-## ▸ QUALITY_CRITERIA
+## ▸ VERIFICATION_CRITERIA
 
-When reviewing AI workflows and technical outputs, I assess:
+When reviewing system behavior and AI-generated technical outputs, I assess:
 
 ```text
-[01] Completeness      — were the stated requirements met?
-[02] Accuracy          — are claims supported by evidence?
-[03] Consistency       — do the results contradict one another?
-[04] Correctness       — are data and errors handled properly?
-[05] Traceability       — can the verification process be reconstructed?
+[01] Completeness   — are the requirements covered?
+[02] Accuracy       — are conclusions supported by evidence?
+[03] Consistency    — do components and descriptions agree?
+[04] Correctness    — are data and errors handled properly?
+[05] Traceability   — can the analysis be reproduced?
 ```
 
 **Rule:** when evidence is insufficient, the result is marked as "not verified" rather than assumed to be correct.
@@ -137,7 +125,7 @@ When reviewing AI workflows and technical outputs, I assess:
   <a href="https://www.linkedin.com/in/kate-motsar-b56974267/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-0a0e1a?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="LinkedIn" />
   </a>
-  <a href="https://ekatmoz88-alt.github.io/github-profile-dashboard-vite/?role=ai-qa" target="_blank" rel="noopener noreferrer">
+  <a href="https://ekatmoz88-alt.github.io/github-profile-dashboard-vite/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Portfolio-0a0e1a?style=for-the-badge&logo=github&logoColor=00F0FF" alt="Portfolio" />
   </a>
 </p>
