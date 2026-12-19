@@ -46,9 +46,9 @@ I distinguish confirmed facts, source-based findings, assumptions, and items tha
 
 🗄️ **Oracle Global11** — analysis and documentation of relational data models, data dictionaries, OLAP design, and Oracle DMRS metadata.
 
-🌐 **PPO Territory and Deshifrator Workstation** — investigation of two separate software systems. The documentation describes their structures, components, and integrations without treating unsupported relationships as established facts.
+🌐 **PPO Territory and Deshifrator Workstation** — investigation of two separate software systems. The documentation covers system architecture, SQLite/Oracle data models, `Printer.exe` BAML reconstruction, UMMS SOAP Fault matrices, and POSH VBD gateway specs (72 Markdown files validated in CI) without treating unsupported relationships as established facts.
 
-⚙️ **UMMS Local SOAP Stand** — a local SOAP 1.1 test stand for investigating client interactions. Includes a Python Mock with 12 handlers and focused tests. The contract test covers `searchPersonFile`. Full XSD validation and compatibility with the production server have not been established.
+⚙️ **UMMS Local SOAP Stand** — a local SOAP 1.1 test stand for investigating client interactions. Includes an async C# (.NET 8) client (`UmmsSoapClient.cs`, AES-256 `dat.umms` helper, `LayoutProviders.cs` with xUnit tests), a live Python SOAP 1.1 mock (`/api/mock` on [https://umms-local-stand.vercel.app](https://umms-local-stand.vercel.app)), and interactive Scenario 1–4 cards. Compatibility with the closed production server is not claimed.
 
 📜 **API Documentation Portfolio** — REST API documentation using OpenAPI 3.1 and SOAP/WSDL contracts, with documentation quality checks using Spectral and Redocly CLI.
 
