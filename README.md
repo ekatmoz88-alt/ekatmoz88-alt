@@ -38,7 +38,7 @@ I distinguish confirmed facts, source-based findings, assumptions, and items tha
 
 ## ▸ SELECTED_PROJECTS
 
-📐 **Systems Architecture, API & AI QA Portfolio** — Docusaurus portal with 8-module C4/Sequence diagrams, OpenAPI 3.1 (`DocFlow` & `Orders` APIs), Spectral linting (4 error rules), and 13 fail-closed `pytest` checks. [`Repository`](https://github.comekatmoz88-alt/ai-docs-portfolio) · [`Live Portal`](https://ekatmoz88-alt.github.io/ai-docs-portfolio/)
+📐 **Systems Architecture, API & AI QA Portfolio** — Docusaurus portal with 8-module C4/Sequence diagrams, OpenAPI 3.1 (`DocFlow` & `Orders` APIs), Spectral linting (4 error rules), and 13 fail-closed `pytest` checks. [`Repository`](https://github.com/ekatmoz88-alt/ai-docs-portfolio) · [`Live Portal`](https://ekatmoz88-alt.github.io/ai-docs-portfolio/)
 
 🔍 **AI Claim Verification** — a Python CLI that validates structured claim/evidence records against JSON Schema, checks local Git commit/blob/line/hash anchors, and applies ACV-METHOD 2.0 rules. It emits `verification_status`, `policy_flags`, and `publication_allowed`; it does not call an LLM, fetch external URLs, or publish to GitHub. [`Repository`](https://github.com/ekatmoz88-alt/ai-claim-verification)
 
